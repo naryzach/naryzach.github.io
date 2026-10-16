@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - Pocket Studio</title>
+  <meta name="description" content="Privacy Policy for Pocket Studio Android application (com.naryzach.pocketstudio).">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <nav class="nav">
+        <a href="../index.html" class="nav-brand">
+          <span>Ryan</span>
+          <span style="color: var(--text-muted); font-weight: 400;">/ naryzach</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="../index.html#apps">Apps</a></li>
+          <li><a href="index.html">Privacy Policies</a></li>
+          <li><a href="https://github.com/naryzach" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="mailto:ryan5071@gmail.com">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <div class="doc-box">
+        <h1>Privacy Policy for Pocket Studio</h1>
+        <div class="doc-meta">
+          <strong>Application ID:</strong> <code>com.naryzach.pocketstudio</code> &bull;
+          <strong>Developer:</strong> Ryan (naryzach) &bull;
+          <strong>Effective Date:</strong> October 16, 2026
+        </div>
+
+        <div class="doc-callout">
+          <p>
+            <strong>Summary:</strong> Pocket Studio is designed with complete privacy in mind. Everything you create stays on your phone. The app has no accounts, no advertisements, no tracking, and no analytics. No data is ever collected by or transmitted to the developer.
+          </p>
+        </div>
+
+        <h2>1. Overview</h2>
+        <p>
+          Pocket Studio ("the App") is an Android application developed by Ryan (naryzach) for recording, organizing, and practicing musical ideas and songs. This Privacy Policy discloses what data the App accesses, how it is used, and how your privacy is protected in compliance with Google Play Developer Policies.
+        </p>
+
+        <h2>2. Permissions and Information the App Uses</h2>
+
+        <h3>Microphone (Audio Recording)</h3>
+        <p>
+          The App requests permission to access your device microphone (<code>android.permission.RECORD_AUDIO</code> and foreground service <code>FOREGROUND_SERVICE_MICROPHONE</code>).
+        </p>
+        <ul>
+          <li><strong>Purpose:</strong> Audio access is used solely to record your musical takes, detect instrument pitch for the built-in tuner, and analyze audio for chord and scale recognition during practice.</li>
+          <li><strong>Processing & Storage:</strong> All audio analysis is performed entirely in real-time on your device. Audio is never streamed or sent to any remote server or third party. Audio files are saved exclusively within the App's private local storage on your device.</li>
+          <li><strong>Control:</strong> Audio recording only begins when you explicitly tap the Record button, and a persistent notification is displayed while recording is active.</li>
+        </ul>
+
+        <h3>Notifications and Background Services</h3>
+        <p>
+          The App uses notification permissions (<code>android.permission.POST_NOTIFICATIONS</code>) and background services (<code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>):
+        </p>
+        <ul>
+          <li>Used strictly to display playback or recording controls (such as Pause and Stop) in your device's notification area, ensuring you can control active takes while using other apps or with your screen turned off.</li>
+        </ul>
+
+        <h3>Network Access and Optional Backups</h3>
+        <p>
+          The App requests network permissions (<code>android.permission.INTERNET</code>, <code>android.permission.ACCESS_NETWORK_STATE</code>, and <code>FOREGROUND_SERVICE_DATA_SYNC</code>):
+        </p>
+        <ul>
+          <li><strong>User-Configured Backups:</strong> Network access is used <em>only</em> if you voluntarily configure backup synchronization to a server you own or control (such as a personal WebDAV server or Network Attached Storage / NAS box).</li>
+          <li><strong>No Developer Intermediary:</strong> When configured, backups transfer directly between your phone and your chosen destination server. The developer does not operate any intermediate proxy, cannot view your data, and receives no copy of your files.</li>
+          <li><strong>Default Offline Operation:</strong> If you do not configure an external backup location, the App never initiates any network connections.</li>
+        </ul>
+
+        <h2>3. Data Security and Credential Protection</h2>
+        <ul>
+          <li><strong>Encrypted Credentials:</strong> Any authentication credentials (server address, usernames, passwords) you enter for WebDAV backups are stored locally on your device with passwords securely encrypted using the Android Keystore system.</li>
+          <li><strong>Secure Transport:</strong> The App supports secure HTTPS transport for backups. If connecting to a local NAS with a self-signed certificate, you may approve that specific certificate by its fingerprint. Certificate verification is never disabled.</li>
+        </ul>
+
+        <h2>4. Third-Party Services and Analytics</h2>
+        <p>
+          Pocket Studio does not integrate any third-party SDKs, advertising networks, or analytics providers:
+        </p>
+        <ul>
+          <li>No advertising networks (e.g., Google AdMob, Unity Ads).</li>
+          <li>No third-party analytics or telemetry platforms (e.g., Firebase Analytics, Mixpanel, Crashlytics).</li>
+          <li>No user tracking or profiling across apps or websites.</li>
+        </ul>
+
+        <h2>5. User Sharing and Export</h2>
+        <p>
+          The App will never share your recordings or documents automatically. If you choose to use the "Share" or "Export" feature, files are passed to Android's standard system share sheet for you to choose the destination app.
+        </p>
+
+        <h2>6. Data Retention and Deletion (Google Play Compliance)</h2>
+        <p>
+          Because Pocket Studio operates on a local-first model and does not maintain developer-hosted servers or user accounts:
+        </p>
+        <ul>
+          <li><strong>Deleting within the App:</strong> Deleting an individual take or project session moves it to the App's trash. Emptying the trash removes the files immediately.</li>
+          <li><strong>Complete Local Deletion:</strong> You can completely and permanently delete all recordings, project files, and saved settings at any time by clearing the App's storage (via <em>Android Settings &gt; Apps &gt; Pocket Studio &gt; Storage &gt; Clear Storage</em>) or by uninstalling the application from your device.</li>
+          <li><strong>Backup Deletion:</strong> Any backup files synced to your personal NAS or WebDAV storage can be deleted directly by you on your own storage server at any time.</li>
+        </ul>
+
+        <h2>7. Children's Privacy</h2>
+        <p>
+          Pocket Studio is a general utility tool and is not directed to children under the age of 13. We do not knowingly collect, request, or retain any personal identifiable information from children.
+        </p>
+
+        <h2>8. Changes to This Privacy Policy</h2>
+        <p>
+          We may update our Privacy Policy periodically. Any updates will be published directly to this page with an updated "Effective Date" at the top of the document. We recommend checking this page occasionally for any updates.
+        </p>
+
+        <h2>9. Contact Us</h2>
+        <p>
+          If you have questions, concerns, or inquiries regarding this Privacy Policy or data privacy in Pocket Studio, please contact the developer directly:
+        </p>
+        <p style="margin-top: 0.5rem;">
+          <strong>Developer:</strong> Ryan (naryzach)<br>
+          <strong>Email:</strong> <a href="mailto:ryan5071@gmail.com" style="color: var(--accent);">ryan5071@gmail.com</a><br>
+          <strong>GitHub:</strong> <a href="https://github.com/naryzach" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">github.com/naryzach</a>
+        </p>
+      </div>
+    </main>
+
+    <footer>
+      <div>&copy; 2026 Ryan (naryzach). All rights reserved.</div>
+      <div>
+        <a href="../index.html">Home</a> &bull;
+        <a href="index.html">All Privacy Policies</a> &bull;
+        <a href="https://github.com/naryzach" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
