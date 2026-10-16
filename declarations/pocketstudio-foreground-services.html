@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Google Play Policy Declarations - Pocket Studio Foreground Services</title>
+  <meta name="description" content="Google Play Console Foreground Service permission declarations (microphone, mediaPlayback, dataSync) and demonstration video for Pocket Studio (com.naryzach.pocketstudio).">
+  <link rel="stylesheet" href="../css/style.css">
+  <script>
+    function copyToClipboard(id, btnId) {
+      const el = document.getElementById(id);
+      const text = el.innerText || el.textContent;
+      navigator.clipboard.writeText(text).then(() => {
+        const btn = document.getElementById(btnId);
+        const originalText = btn.innerText;
+        btn.innerText = "Copied!";
+        btn.style.borderColor = "var(--success)";
+        btn.style.color = "var(--success)";
+        setTimeout(() => {
+          btn.innerText = originalText;
+          btn.style.borderColor = "";
+          btn.style.color = "";
+        }, 2000);
+      });
+    }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <nav class="nav">
+        <a href="../index.html" class="nav-brand">
+          <span>Ryan</span>
+          <span style="color: var(--text-muted); font-weight: 400;">/ naryzach</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="../index.html#apps">Apps</a></li>
+          <li><a href="../privacy/index.html">Privacy</a></li>
+          <li><a href="index.html" class="active">Declarations</a></li>
+          <li><a href="https://github.com/naryzach" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="mailto:ryan5071@gmail.com">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <div class="doc-box">
+        <div style="display: flex; gap: 0.5rem; align-items: center; margin-bottom: 0.5rem; flex-wrap: wrap;">
+          <span class="card-tag">Google Play Declaration</span>
+          <span class="card-tag" style="background: rgba(56, 189, 248, 0.15); color: var(--accent);">MICROPHONE</span>
+          <span class="card-tag" style="background: rgba(52, 211, 153, 0.15); color: var(--success);">MEDIA_PLAYBACK</span>
+          <span class="card-tag" style="background: rgba(251, 191, 36, 0.15); color: #f59e0b;">DATA_SYNC</span>
+        </div>
+        <h1>Pocket Studio — Foreground Service Declarations</h1>
+        <div class="doc-meta">
+          <strong>Application ID:</strong> <code>com.naryzach.pocketstudio</code> &bull;
+          <strong>Target SDK:</strong> Android 16 (API 36) &bull;
+          <strong>Developer:</strong> Ryan (naryzach)
+        </div>
+
+        <div class="doc-callout">
+          <p>
+            <strong>Declaration Reference:</strong> This page provides the policy justification text and demonstration video for the three foreground services used in Pocket Studio (<code>microphone</code>, <code>mediaPlayback</code>, and <code>dataSync</code>) to comply with Google Play Foreground Service Policies.
+          </p>
+        </div>
+
+        <!-- Section 1: Video -->
+        <h2>1. Demonstration Video</h2>
+        <p>
+          This demonstration video shows user initiation, persistent notifications with actions in the notification shade, and clean termination for both audio recording and playback:
+        </p>
+
+        <div class="url-box">
+          <code id="video-url">https://naryzach.github.io/videos/pocketstudio-fgs-demo.mp4</code>
+          <button class="copy-btn" id="copy-video-btn" onclick="copyToClipboard('video-url', 'copy-video-btn')">Copy URL</button>
+        </div>
+
+        <div class="video-wrapper">
+          <video class="video-player" controls playsinline preload="metadata">
+            <source src="../videos/pocketstudio-fgs-demo.mp4" type="video/mp4">
+            Your browser does not support the video tag. <a href="../videos/pocketstudio-fgs-demo.mp4">Download video</a>.
+          </video>
+        </div>
+        <p class="video-caption">
+          <em>Video breakdown: (1) Musician taps Record to start live microphone capture; (2) RecordingService runs as microphone foreground service; (3) Notification shade is expanded showing "Recording..." with Pause/Stop controls; (4) Recording is stopped and saved as a take; (5) Musician taps Play to hear the take; (6) PlaybackService runs as mediaPlayback foreground service; (7) Notification shade shows "Playing..." media notification; (8) Playback stopped and service dismissed.</em>
+        </p>
+
+        <!-- Section 2: FOREGROUND_SERVICE_MICROPHONE -->
+        <h2>2. Declaration: FOREGROUND_SERVICE_MICROPHONE</h2>
+        <p><strong>Service component:</strong> <code>com.naryzach.pocketstudio.audio.RecordingService</code></p>
+
+        <h3>Question 1: What tasks require your app to use this permission?</h3>
+        <div class="copy-box">
+          <div class="copy-box-header">
+            <span>COPY FOR PLAY CONSOLE</span>
+            <button class="copy-btn" id="copy-mic-q1-btn" onclick="copyToClipboard('mic-q1', 'copy-mic-q1-btn')">Copy Text</button>
+          </div>
+          <div class="copy-text" id="mic-q1">Real-time multitrack audio recording and music idea capture via device microphone (RecordingService).</div>
+        </div>
+
+        <h3>Question 2: Describe your app's use of this permission, including why the task must start immediately and cannot be paused or restarted.</h3>
+        <div class="copy-box">
+          <div class="copy-box-header">
+            <span>COPY FOR PLAY CONSOLE</span>
+            <button class="copy-btn" id="copy-mic-q2-btn" onclick="copyToClipboard('mic-q2', 'copy-mic-q2-btn')">Copy Text</button>
+          </div>
+          <div class="copy-text" id="mic-q2">Pocket Studio is a multitrack recording and music songwriting notepad. When a musician taps Record, the application must immediately capture continuous uncompressed PCM/WAV audio from the device microphone.
+
+1. Why it must start immediately:
+Live musical performances and songwriting ideas cannot be deferred. The audio stream must engage instantaneously when the user triggers recording so the capture aligns with the musician's performance in real time.
+
+2. Why it cannot be paused or restarted:
+Acoustic recording requires uninterrupted buffer streaming. If the device screen turns off, locks on a music stand, or the user switches to a chord chart or lyrics app, the recording must continue without dropouts or process termination. Pausing or restarting would lose the musician's take and produce corrupted audio files.
+
+3. User visibility and controls:
+The service is initiated exclusively by direct user action. While active, it displays a persistent MediaStyle notification showing elapsed recording time with visible Pause and "Stop and save" buttons. The service terminates immediately when the user taps Stop or Discard.</div>
+        </div>
+
+        <!-- Section 3: FOREGROUND_SERVICE_MEDIA_PLAYBACK -->
+        <h2>3. Declaration: FOREGROUND_SERVICE_MEDIA_PLAYBACK</h2>
+        <p><strong>Service component:</strong> <code>com.naryzach.pocketstudio.audio.PlaybackService</code></p>
+
+        <h3>Question 1: What tasks require your app to use this permission?</h3>
+        <div class="copy-box">
+          <div class="copy-box-header">
+            <span>COPY FOR PLAY CONSOLE</span>
+            <button class="copy-btn" id="copy-play-q1-btn" onclick="copyToClipboard('play-q1', 'copy-play-q1-btn')">Copy Text</button>
+          </div>
+          <div class="copy-text" id="play-q1">Continuous audio playback of recorded takes, multitrack mixdowns, and instrument accompaniment (PlaybackService).</div>
+        </div>
+
+        <h3>Question 2: Describe your app's use of this permission, including why the task must start immediately and cannot be paused or restarted.</h3>
+        <div class="copy-box">
+          <div class="copy-box-header">
+            <span>COPY FOR PLAY CONSOLE</span>
+            <button class="copy-btn" id="copy-play-q2-btn" onclick="copyToClipboard('play-q2', 'copy-play-q2-btn')">Copy Text</button>
+          </div>
+          <div class="copy-text" id="play-q2">Pocket Studio plays back recorded acoustic takes, rhythm click tracks, and multi-layered song arrangements.
+
+1. Why it must start immediately:
+Playback accompanies practicing musicians in real time and must engage immediately when the user presses Play.
+
+2. Why it cannot be paused or restarted:
+Musicians practice their instruments while their phone is locked or while viewing external sheet music, tablature, or chord charts in another app. Background playback must continue seamlessly without interruption when the screen turns off. Deferring or pausing playback disrupts the musician's practice.
+
+3. User visibility and controls:
+An ongoing MediaStyle notification presents active playback status, track progress, and playback controls (Pause, Stop). The service terminates immediately when playback ends or the user taps Stop.</div>
+        </div>
+
+        <!-- Section 4: FOREGROUND_SERVICE_DATA_SYNC -->
+        <h2>4. Declaration: FOREGROUND_SERVICE_DATA_SYNC</h2>
+        <p><strong>Service component:</strong> <code>androidx.work.impl.foreground.SystemForegroundService</code></p>
+
+        <h3>Question 1: What tasks require your app to use this permission?</h3>
+        <div class="copy-box">
+          <div class="copy-box-header">
+            <span>COPY FOR PLAY CONSOLE</span>
+            <button class="copy-btn" id="copy-sync-q1-btn" onclick="copyToClipboard('sync-q1', 'copy-sync-q1-btn')">Copy Text</button>
+          </div>
+          <div class="copy-text" id="sync-q1">User-initiated backup upload of large uncompressed multitrack audio sessions to the user's private WebDAV/NAS server.</div>
+        </div>
+
+        <h3>Question 2: Describe your app's use of this permission, including why the task must start immediately and cannot be paused or restarted.</h3>
+        <div class="copy-box">
+          <div class="copy-box-header">
+            <span>COPY FOR PLAY CONSOLE</span>
+            <button class="copy-btn" id="copy-sync-q2-btn" onclick="copyToClipboard('sync-q2', 'copy-sync-q2-btn')">Copy Text</button>
+          </div>
+          <div class="copy-text" id="sync-q2">Pocket Studio provides an optional backup feature allowing musicians to upload raw WAV files and project sessions directly to their own private self-hosted WebDAV or NAS server.
+
+1. Why it must start immediately:
+When the user taps "Back up now" in settings or when a scheduled sync job runs on unmetered Wi-Fi, the backup worker initiates file transfers to ensure changes are safely stored off-device.
+
+2. Why it cannot be paused or restarted:
+Multitrack sessions can be hundreds of megabytes in size. Dropping or killing the HTTP connection mid-transfer corrupts archive files on the destination server and wastes user network bandwidth by forcing full re-uploads. Running as a foreground data sync service ensures the active socket connection finishes transferring the payload.
+
+3. User visibility and controls:
+Managed via WorkManager with an active system notification indicating backup progress and server status. The service terminates immediately when synchronization is finished or if the user cancels the backup.</div>
+        </div>
+
+      </div>
+    </main>
+
+    <footer>
+      <div>&copy; 2026 Ryan (naryzach). All rights reserved.</div>
+      <div>
+        <a href="../index.html">Home</a> &bull;
+        <a href="../privacy/pocketstudio.html">Pocket Studio Privacy Policy</a> &bull;
+        <a href="index.html">All Declarations</a> &bull;
+        <a href="https://github.com/naryzach" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

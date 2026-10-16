@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Google Play Policy Declaration - IronLog Foreground Service Special Use</title>
+  <meta name="description" content="Google Play Console Foreground Service Special Use permission declaration and demonstration video for IronLog (com.naryzach.ironlog).">
+  <link rel="stylesheet" href="../css/style.css">
+  <script>
+    function copyToClipboard(id, btnId) {
+      const el = document.getElementById(id);
+      const text = el.innerText || el.textContent;
+      navigator.clipboard.writeText(text).then(() => {
+        const btn = document.getElementById(btnId);
+        const originalText = btn.innerText;
+        btn.innerText = "Copied!";
+        btn.style.borderColor = "var(--success)";
+        btn.style.color = "var(--success)";
+        setTimeout(() => {
+          btn.innerText = originalText;
+          btn.style.borderColor = "";
+          btn.style.color = "";
+        }, 2000);
+      });
+    }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <nav class="nav">
+        <a href="../index.html" class="nav-brand">
+          <span>Ryan</span>
+          <span style="color: var(--text-muted); font-weight: 400;">/ naryzach</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="../index.html#apps">Apps</a></li>
+          <li><a href="../privacy/index.html">Privacy</a></li>
+          <li><a href="index.html" class="active">Declarations</a></li>
+          <li><a href="https://github.com/naryzach" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="mailto:ryan5071@gmail.com">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <div class="doc-box">
+        <div style="display: flex; gap: 0.5rem; align-items: center; margin-bottom: 0.5rem;">
+          <span class="card-tag">Google Play Declaration</span>
+          <span class="card-tag" style="background: rgba(52, 211, 153, 0.15); color: var(--success);">SPECIAL_USE</span>
+        </div>
+        <h1>IronLog — Foreground Service Declaration</h1>
+        <div class="doc-meta">
+          <strong>Application ID:</strong> <code>com.naryzach.ironlog</code> &bull;
+          <strong>Permission:</strong> <code>FOREGROUND_SERVICE_SPECIAL_USE</code> &bull;
+          <strong>Service:</strong> <code>com.naryzach.ironlog.notify.WorkoutService</code>
+        </div>
+
+        <div class="doc-callout">
+          <p>
+            <strong>Declaration Reference:</strong> This document and demonstration video satisfy the Google Play Console requirement for the <code>FOREGROUND_SERVICE_SPECIAL_USE</code> declaration under Android 14+ (API 34/35/36).
+          </p>
+        </div>
+
+        <!-- Section 1: Video -->
+        <h2>1. Demonstration Video</h2>
+        <p>
+          Google Play Console requires a publicly accessible video link showing user initiation, persistent notification controls, and termination:
+        </p>
+
+        <div class="url-box">
+          <code id="video-url">https://naryzach.github.io/videos/ironlog-fgs-demo.mp4</code>
+          <button class="copy-btn" id="copy-video-btn" onclick="copyToClipboard('video-url', 'copy-video-btn')">Copy URL</button>
+        </div>
+
+        <div class="video-wrapper">
+          <video class="video-player" controls playsinline preload="metadata">
+            <source src="../videos/ironlog-fgs-demo.mp4" type="video/mp4">
+            Your browser does not support the video tag. <a href="../videos/ironlog-fgs-demo.mp4">Download video</a>.
+          </video>
+        </div>
+        <p class="video-caption">
+          <em>Video breakdown: (1) User taps "Start workout" and begins an empty session; (2) WorkoutService starts immediately and displays real-time timer; (3) Notification shade is expanded showing ongoing workout notification with timer and actions; (4) User finishes workout, immediately terminating the foreground service and dismissing notification.</em>
+        </p>
+
+        <!-- Section 2: Question 1 -->
+        <h2>2. Play Console Question 1: What tasks require your app to use the FOREGROUND_SERVICE_SPECIAL_USE permission?</h2>
+        <div class="copy-box">
+          <div class="copy-box-header">
+            <span>COPY FOR PLAY CONSOLE</span>
+            <button class="copy-btn" id="copy-q1-btn" onclick="copyToClipboard('text-q1', 'copy-q1-btn')">Copy Text</button>
+          </div>
+          <div class="copy-text" id="text-q1">Active resistance training workout session tracking and real-time rest interval timer (WorkoutService).</div>
+        </div>
+
+        <!-- Section 3: Question 2 -->
+        <h2>3. Play Console Question 2: Describe your app's use of this permission, including why the task must start immediately and cannot be paused or restarted.</h2>
+        <div class="copy-box">
+          <div class="copy-box-header">
+            <span>COPY FOR PLAY CONSOLE</span>
+            <button class="copy-btn" id="copy-q2-btn" onclick="copyToClipboard('text-q2', 'copy-q2-btn')">Copy Text</button>
+          </div>
+          <div class="copy-text" id="text-q2">IronLog is an offline resistance training tracker. When an athlete begins a workout session or logs a completed set, the WorkoutService foreground service starts immediately to maintain the active workout clock and rest interval countdown timer.
+
+1. Why it must start immediately:
+Resistance training relies on precise rest periods (e.g., 60s, 90s, 120s) between sets to regulate neuromuscular recovery and training stimulus. When a set is logged or a routine is started, the rest timer must begin instantly. Deferring execution via WorkManager or background jobs introduces unpredictable scheduling delays, breaking the user's training regimen.
+
+2. Why it cannot be paused or restarted:
+Workout timing and rest countdowns track live, continuous physical time. If the operating system pauses, defers, or kills the process while the user turns off the screen, locks their device, or uses another app (such as music or notes in the gym), timer accuracy is destroyed and the user misses their rest window.
+
+3. User visibility and lifecycle:
+The service is explicitly initiated by the user tapping "Start Workout". While active, it displays an ongoing, high-visibility notification indicating the elapsed session time, current exercise, and rest timer countdown. The foreground service terminates immediately when the athlete finishes or cancels their workout session.</div>
+        </div>
+
+        <!-- Section 4: Manifest Details -->
+        <h2>4. Manifest Configuration</h2>
+        <p>
+          Configured in <code>AndroidManifest.xml</code> with property declaration:
+        </p>
+        <pre style="background: rgba(15, 23, 42, 0.6); padding: 1rem; border-radius: 8px; border: 1px solid var(--surface-border); overflow-x: auto; font-size: 0.85rem; color: var(--text-primary); margin: 1rem 0;"><code>&lt;uses-permission android:name="android.permission.FOREGROUND_SERVICE" /&gt;
+&lt;uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" /&gt;
+
+&lt;service
+    android:name=".notify.WorkoutService"
+    android:exported="false"
+    android:foregroundServiceType="specialUse"&gt;
+    &lt;property
+        android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+        android:value="workout_in_progress_notification" /&gt;
+&lt;/service&gt;</code></pre>
+
+      </div>
+    </main>
+
+    <footer>
+      <div>&copy; 2026 Ryan (naryzach). All rights reserved.</div>
+      <div>
+        <a href="../index.html">Home</a> &bull;
+        <a href="../privacy/ironlog.html">IronLog Privacy Policy</a> &bull;
+        <a href="index.html">All Declarations</a> &bull;
+        <a href="https://github.com/naryzach" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
