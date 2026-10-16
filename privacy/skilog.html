@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - SkiLog</title>
+  <meta name="description" content="Privacy Policy for SkiLog Android application (com.naryzach.skilog).">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <nav class="nav">
+        <a href="../index.html" class="nav-brand">
+          <span>Ryan</span>
+          <span style="color: var(--text-muted); font-weight: 400;">/ naryzach</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="../index.html#apps">Apps</a></li>
+          <li><a href="index.html">Privacy Policies</a></li>
+          <li><a href="https://github.com/naryzach" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="mailto:ryan5071@gmail.com">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <div class="doc-box">
+        <h1>Privacy Policy for SkiLog</h1>
+        <div class="doc-meta">
+          <strong>Application ID:</strong> <code>com.naryzach.skilog</code> &bull;
+          <strong>Developer:</strong> Ryan (naryzach) &bull;
+          <strong>Effective Date:</strong> October 16, 2026
+        </div>
+
+        <div class="doc-callout">
+          <p>
+            <strong>Summary:</strong> SkiLog is a private ski day and tour tracker. Location and GPS track data are collected strictly on-device during user-initiated recording sessions and remain on your phone. No tracking, no ads, and no account required.
+          </p>
+        </div>
+
+        <h2>1. Overview</h2>
+        <p>
+          SkiLog ("the App") is an Android application developed by Ryan (naryzach) to track ski sessions, downhill laps, vertical drop, speed, and snow conditions. This document outlines how location and personal data are processed in compliance with Google Play Developer Policies.
+        </p>
+
+        <h2>2. Location Data Usage</h2>
+        <p>
+          SkiLog requests precise and approximate location permissions (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>, and foreground service <code>FOREGROUND_SERVICE_LOCATION</code>):
+        </p>
+        <ul>
+          <li><strong>Purpose:</strong> Location data is used solely to record your ski tracks on the mountain, compute speed, measure elevation change and vertical descent, and segment downhill runs versus lift rides.</li>
+          <li><strong>On-Device Processing:</strong> All GPS fixes and track geometries are calculated and stored locally on your device in the App's private database. Location coordinates are <strong>never</strong> transmitted to developer servers or external third parties.</li>
+          <li><strong>User Control:</strong> Location tracking only runs when you actively tap "Start Day" or "Record", and is accompanied by a persistent notification allowing you to pause or stop tracking at any time. Tracking stops immediately upon ending your session.</li>
+        </ul>
+
+        <h2>3. Notifications and Background Operation</h2>
+        <ul>
+          <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Displays the active recording session status, run counts, current elevation, and quick stop/pause actions.</li>
+          <li><strong>Wake Lock (<code>WAKE_LOCK</code>):</strong> Allows the GPS receiver to accurately record track points while your phone is safely stored in your ski jacket pocket with the screen off.</li>
+        </ul>
+
+        <h2>4. Network Access and Backups</h2>
+        <ul>
+          <li>The App requests <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> solely to allow you to synchronize your ski logs and GPX tracks to a user-owned backup server (such as your personal WebDAV/NAS server).</li>
+          <li>If you do not set up an external backup, the App operates entirely offline.</li>
+        </ul>
+
+        <h2>5. Third-Party Services and Analytics</h2>
+        <p>
+          SkiLog is built with zero surveillance architecture:
+        </p>
+        <ul>
+          <li>No advertising SDKs or third-party banners.</li>
+          <li>No behavioral analytics, telemetry, or user tracking services.</li>
+          <li>No location brokers or data resale.</li>
+        </ul>
+
+        <h2>6. Data Retention and Deletion</h2>
+        <ul>
+          <li>You can delete any ski day, individual run, or saved mountain record from the App's interface.</li>
+          <li>To permanently delete all tracked GPS data and session history, clear App data in <em>Android Settings &gt; Apps &gt; SkiLog &gt; Storage &gt; Clear Storage</em> or uninstall the App.</li>
+        </ul>
+
+        <h2>7. Children's Privacy</h2>
+        <p>
+          SkiLog is not directed at children under the age of 13 and does not knowingly collect personal information from children.
+        </p>
+
+        <h2>8. Contact Information</h2>
+        <p>
+          If you have questions about SkiLog's privacy practices, contact:
+        </p>
+        <p style="margin-top: 0.5rem;">
+          <strong>Developer:</strong> Ryan (naryzach)<br>
+          <strong>Email:</strong> <a href="mailto:ryan5071@gmail.com" style="color: var(--accent);">ryan5071@gmail.com</a><br>
+          <strong>GitHub:</strong> <a href="https://github.com/naryzach" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">github.com/naryzach</a>
+        </p>
+      </div>
+    </main>
+
+    <footer>
+      <div>&copy; 2026 Ryan (naryzach). All rights reserved.</div>
+      <div>
+        <a href="../index.html">Home</a> &bull;
+        <a href="index.html">All Privacy Policies</a> &bull;
+        <a href="https://github.com/naryzach" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - Lab Manager</title>
+  <meta name="description" content="Privacy Policy for Lab Manager Android application (com.ryang.labmanager).">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <nav class="nav">
+        <a href="../index.html" class="nav-brand">
+          <span>Ryan</span>
+          <span style="color: var(--text-muted); font-weight: 400;">/ naryzach</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="../index.html#apps">Apps</a></li>
+          <li><a href="index.html">Privacy Policies</a></li>
+          <li><a href="https://github.com/naryzach" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="mailto:ryan5071@gmail.com">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <div class="doc-box">
+        <h1>Privacy Policy for Lab Manager</h1>
+        <div class="doc-meta">
+          <strong>Application ID:</strong> <code>com.ryang.labmanager</code> &bull;
+          <strong>Developer:</strong> Ryan (naryzach) &bull;
+          <strong>Effective Date:</strong> October 16, 2026
+        </div>
+
+        <div class="doc-callout">
+          <p>
+            <strong>Summary:</strong> Lab Manager is a research laboratory reagent and inventory tracking tool. Camera access is used exclusively for on-device barcode and QR scanning. Inventory data connects only to your laboratory's designated backend. No advertising or third-party tracking.
+          </p>
+        </div>
+
+        <h2>1. Overview</h2>
+        <p>
+          Lab Manager ("the App") is an Android application developed by Ryan (naryzach) to assist research scientists and laboratory personnel in tracking consumable inventory, chemical reagents, order histories, and vendor manifests.
+        </p>
+
+        <h2>2. Camera Access (Barcode Scanning)</h2>
+        <p>
+          The App requests access to your device camera (<code>android.permission.CAMERA</code>):
+        </p>
+        <ul>
+          <li><strong>Purpose:</strong> The camera is used solely to scan barcodes, Data Matrix codes, and QR codes printed on reagent bottles, consumable packaging, and laboratory manifests.</li>
+          <li><strong>On-Device Processing:</strong> Video frames from the camera viewfinder are processed completely on-device in real-time by the barcode detection engine to extract item identifiers. Camera frames are never recorded, saved to storage, or transmitted over the network.</li>
+          <li><strong>User Control:</strong> The camera is only active while the scanner interface is actively open.</li>
+        </ul>
+
+        <h2>3. Network Access &amp; Laboratory Database Synchronization</h2>
+        <ul>
+          <li>The App uses network permissions (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>) strictly to synchronize inventory catalogs, stock levels, and order requests with your laboratory's configured database or server.</li>
+          <li>We do not redirect or copy laboratory inventory records to third-party data brokers or marketing services.</li>
+        </ul>
+
+        <h2>4. Notifications</h2>
+        <ul>
+          <li>The App uses <code>POST_NOTIFICATIONS</code> to deliver alerts regarding low reagent stock levels, expiring chemicals, or incoming delivery updates.</li>
+        </ul>
+
+        <h2>5. Third-Party Services and Advertising</h2>
+        <ul>
+          <li><strong>No Advertisements:</strong> Lab Manager contains zero commercial ad SDKs.</li>
+          <li><strong>No User Profiling:</strong> We do not track users across websites or apps.</li>
+        </ul>
+
+        <h2>6. Data Retention and Deletion</h2>
+        <ul>
+          <li>Local cached inventory data can be purged at any time by clearing storage via <em>Android Settings &gt; Apps &gt; Lab Manager &gt; Storage &gt; Clear Storage</em> or by uninstalling the App.</li>
+        </ul>
+
+        <h2>7. Children's Privacy</h2>
+        <p>
+          Lab Manager is professional laboratory software intended for adult researchers and is not directed at children.
+        </p>
+
+        <h2>8. Contact Us</h2>
+        <p>
+          If you have questions regarding Lab Manager or data practices, please contact:
+        </p>
+        <p style="margin-top: 0.5rem;">
+          <strong>Developer:</strong> Ryan (naryzach)<br>
+          <strong>Email:</strong> <a href="mailto:ryan5071@gmail.com" style="color: var(--accent);">ryan5071@gmail.com</a><br>
+          <strong>GitHub:</strong> <a href="https://github.com/naryzach" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">github.com/naryzach</a>
+        </p>
+      </div>
+    </main>
+
+    <footer>
+      <div>&copy; 2026 Ryan (naryzach). All rights reserved.</div>
+      <div>
+        <a href="../index.html">Home</a> &bull;
+        <a href="index.html">All Privacy Policies</a> &bull;
+        <a href="https://github.com/naryzach" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
