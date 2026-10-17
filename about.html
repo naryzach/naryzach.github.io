@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Ryan Gustafson (naryzach)</title>
+  <meta name="description" content="About Ryan Gustafson — Software Engineer and Researcher based in Reno, Nevada. Computational biology, embedded PCB hardware, Rust systems, and outdoor pursuits in the Sierra Nevada.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" href="images/ryan-avatar.png">
+</head>
+<body>
+  
+  <div class="page-container">
+    
+    <!-- Top Nav -->
+    <nav class="top-nav">
+      <a href="index.html" class="top-brand">
+        <img src="images/ryan-avatar.png" alt="Ryan Gustafson">
+        <span>Ryan Gustafson</span>
+      </a>
+      <ul class="top-nav-links">
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="apps.html">Apps</a></li>
+        <li><a href="photography.html">Photography</a></li>
+        <li><a href="privacy/index.html">Privacy</a></li>
+        <li><a href="mailto:ryan5071@gmail.com">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+      <a href="index.html" class="page-breadcrumb">&larr; Back to Home</a>
+      <h1 class="page-title">About Me</h1>
+      <p class="page-subtitle">
+        Bridging computational biology, embedded electronics, systems programming in Rust, and outdoor life in the Sierra Nevada.
+      </p>
+    </header>
+
+    <!-- Content Layout -->
+    <main class="about-layout">
+      
+      <!-- Narrative Story -->
+      <section class="about-story">
+        <p>
+          I am a software engineer and researcher based in <strong>Reno, Nevada</strong>. Rather than confining myself to a single layer of technology, I am driven by the challenge of mastering diverse technical domains from the ground up: from mathematical modeling of molecular interactions to routing high-speed traces on custom circuit boards and writing zero-overhead systems software.
+        </p>
+
+        <p>
+          In <strong>computational biology and machine learning</strong>, my research has explored how evolutionary scale protein language models (such as <strong>ESM-2</strong> and <strong>ESM-3</strong>) can be fine-tuned via <strong>QLoRA</strong> to predict antibody-antigen binding affinities. By modeling CDR-H3 contextual attention and mapping high-dimensional latent spaces with UMAP and t-SNE, this work targets difficult therapeutic protease targets including <em>ADAM17</em> and <em>MMP9</em>.
+        </p>
+
+        <p>
+          In <strong>hardware and embedded systems</strong>, I bring digital designs into physical form. My wall-mounted <strong>Seattle Link Live Tracker</strong> is a custom 154&times;344&nbsp;mm 2-layer PCB powered by an ESP32-S3 that decodes real-time transit GTFS protobuf feeds over Wi-Fi, orchestrating 115 addressable RGB LEDs with fluid comet trails and automatic brightness limiting.
+        </p>
+
+        <p>
+          In <strong>systems engineering and imaging</strong>, I created <strong>LightCraft</strong>—an open-source, clean-room reimplementation of Adobe Lightroom written entirely in <strong>pure Rust</strong>. Designed for zero-compromise raw development speed, it compiles natively for desktop platforms, runs in the browser via WebAssembly, and is automatable by autonomous AI agents via the Model Context Protocol (MCP).
+        </p>
+
+        <p>
+          When I step away from engineering, you will find me taking full advantage of life near <strong>Lake Tahoe and the Sierra Nevada</strong>: skiing resort lines and backcountry bowls, hiking mountain passes, lifting in the gym, and capturing storms, landscapes, and travel architecture through my camera lens.
+        </p>
+
+        <!-- Technical Skills / Toolkit Block -->
+        <div class="skills-block">
+          <h2 class="skills-cat-title">Skills &amp; Technologies</h2>
+          
+          <div style="margin-top: 1rem;">
+            <span class="info-label">Machine Learning &amp; Bioengineering</span>
+            <div class="skill-pills">
+              <span class="skill-pill">Python</span>
+              <span class="skill-pill">PyTorch</span>
+              <span class="skill-pill">ESM-2 / ESM-3</span>
+              <span class="skill-pill">Transformers</span>
+              <span class="skill-pill">QLoRA</span>
+              <span class="skill-pill">BioPython</span>
+              <span class="skill-pill">UMAP / t-SNE</span>
+            </div>
+          </div>
+
+          <div>
+            <span class="info-label">Embedded Hardware &amp; Systems</span>
+            <div class="skill-pills">
+              <span class="skill-pill">KiCad 9 PCB</span>
+              <span class="skill-pill">ESP32-S3</span>
+              <span class="skill-pill">C / C++</span>
+              <span class="skill-pill">Rust</span>
+              <span class="skill-pill">WebAssembly (WASM)</span>
+              <span class="skill-pill">MCP Server</span>
+              <span class="skill-pill">Protobuf</span>
+            </div>
+          </div>
+
+          <div>
+            <span class="info-label">Mobile &amp; Software Development</span>
+            <div class="skill-pills">
+              <span class="skill-pill">Kotlin</span>
+              <span class="skill-pill">Jetpack Compose</span>
+              <span class="skill-pill">Android SDK</span>
+              <span class="skill-pill">SQLite / Room</span>
+              <span class="skill-pill">Bluetooth LE</span>
+              <span class="skill-pill">Health Connect</span>
+              <span class="skill-pill">Git / Linux</span>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- Sidebar Quick Facts -->
+      <aside class="about-sidebar">
+        
+        <div class="info-card">
+          <h2 class="info-card-header">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--accent);">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="16" x2="12" y2="12"></line>
+              <line x1="12" y1="8" x2="12.01" y2="8"></line>
+            </svg>
+            Quick Facts
+          </h2>
+          
+          <div class="info-item">
+            <span class="info-label">Location</span>
+            <span class="info-val">Reno, Nevada &bull; Sierra Nevada</span>
+          </div>
+
+          <div class="info-item">
+            <span class="info-label">Primary Disciplines</span>
+            <span class="info-val">Computational Biology, Embedded Hardware, Systems in Rust, Android</span>
+          </div>
+
+          <div class="info-item">
+            <span class="info-label">Outdoor Pursuits</span>
+            <span class="info-val">Backcountry &amp; Resort Skiing, Mountain Hiking, Strength Training</span>
+          </div>
+
+          <div class="info-item">
+            <span class="info-label">Creative Medium</span>
+            <span class="info-val">Landscape &amp; Astrophotography (RAW)</span>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <h2 class="info-card-header">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--accent);">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+            Connect
+          </h2>
+          <div class="info-item">
+            <span class="info-label">Email</span>
+            <span class="info-val">
+              <a href="mailto:ryan5071@gmail.com" style="color: var(--accent); text-decoration: none;">ryan5071@gmail.com</a>
+            </span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">GitHub</span>
+            <span class="info-val">
+              <a href="https://github.com/naryzach" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">github.com/naryzach</a>
+            </span>
+          </div>
+        </div>
+
+      </aside>
+
+    </main>
+
+    <!-- Interior Footer -->
+    <footer class="site-footer">
+      <div>&copy; 2026 Ryan Gustafson (naryzach). All rights reserved.</div>
+      <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+        <a href="index.html">Home</a> &bull;
+        <a href="projects.html">Projects</a> &bull;
+        <a href="apps.html">Apps</a> &bull;
+        <a href="photography.html">Photography</a> &bull;
+        <a href="privacy/index.html">Privacy</a>
+      </div>
+    </footer>
+
+  </div>
+
+</body>
+</html>

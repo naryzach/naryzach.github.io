@@ -3,544 +3,124 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ryan Gustafson | Software Engineer, Bioengineering & Systems</title>
-  <meta name="description" content="Personal portfolio and research work of Ryan Gustafson (naryzach) — Software Engineer & Researcher working in Computational Biology, Embedded Hardware, Rust Systems, and Privacy-First Android Apps.">
+  <title>Ryan Gustafson | Software Engineer &amp; Researcher</title>
+  <meta name="description" content="Personal portfolio and splash hub for Ryan Gustafson (naryzach) — Software Engineer & Researcher in Reno, NV. Computational Biology, Embedded Hardware, Rust Systems, and Privacy-First Apps.">
   <link rel="stylesheet" href="css/style.css">
   <link rel="icon" type="image/png" href="images/ryan-avatar.png">
 </head>
 <body>
-  <div class="container">
-    
-    <!-- Top Navigation -->
-    <header>
-      <nav class="nav">
-        <a href="index.html" class="nav-brand">
-          <img src="images/ryan-avatar.png" alt="Ryan Gustafson" class="nav-avatar-mini">
-          <span>Ryan Gustafson</span>
-          <span style="color: var(--text-muted); font-weight: 400; font-size: 0.9rem;">/ naryzach</span>
-        </a>
-        <ul class="nav-links">
-          <li><a href="#about">About</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#apps">Apps</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="privacy/index.html">Privacy</a></li>
-          <li><a href="declarations/index.html">Declarations</a></li>
-          <li><a href="https://github.com/naryzach" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-          <li><a href="mailto:ryan5071@gmail.com">Contact</a></li>
-        </ul>
-      </nav>
-    </header>
-
-    <main>
+  
+  <div class="splash-wrapper">
+    <main class="splash-box">
       
-      <!-- Hero Section with Profile Picture / Avatar -->
-      <section class="hero-profile">
-        <div class="avatar-wrapper">
-          <!-- Ryan's Profile Avatar (replace with any personal headshot anytime by placing profile.jpg in images/) -->
-          <img src="images/ryan-avatar.png" alt="Ryan Gustafson" class="avatar-img">
-          <div class="avatar-status-badge" title="Active builder & researcher"></div>
-        </div>
+      <!-- Avatar with Status Pulse -->
+      <div class="splash-avatar-container">
+        <!-- Profile photo (can be replaced with any headshot by saving as images/profile.jpg or images/ryan-avatar.png) -->
+        <img src="images/ryan-avatar.png" alt="Ryan Gustafson" class="splash-avatar">
+        <div class="status-dot-pulse" title="Active builder & researcher in Reno, NV"></div>
+      </div>
 
-        <div class="hero-content">
-          <div class="hero-badge">
-            <span class="badge-dot"></span>
-            <span>Software Engineer &amp; Researcher &bull; Seattle, WA</span>
+      <!-- Identity & Location -->
+      <h1 class="splash-title">Ryan Gustafson</h1>
+      
+      <div class="splash-meta">
+        <span>naryzach</span>
+        <span class="splash-meta-dot"></span>
+        <span>Reno, Nevada</span>
+      </div>
+
+      <!-- Concise Elevator Bio -->
+      <p class="splash-bio">
+        Software engineer and researcher. Exploring <strong>computational biology</strong>, 
+        <strong>embedded PCB hardware</strong>, <strong>systems in Rust</strong>, and 
+        <strong>privacy-first mobile applications</strong>.
+      </p>
+
+      <!-- 2x2 Navigation Portal -->
+      <div class="portal-grid">
+        
+        <!-- Portal Card: Projects & Research -->
+        <a href="projects.html" class="portal-card">
+          <div class="portal-card-header">
+            <div class="portal-icon-title">
+              <span class="portal-icon">🧬</span>
+              <span class="portal-title">Projects &amp; Research</span>
+            </div>
+            <span class="portal-arrow">&rarr;</span>
           </div>
-          <h1>
-            Hi, I'm <span class="gradient-text">Ryan Gustafson</span>.
-          </h1>
-          <p class="hero-subtitle">
-            I engineer software and hardware at the intersection of <strong>computational biology</strong>, 
-            <strong>embedded electronics</strong>, <strong>high-performance systems</strong> in Rust, and 
-            <strong>privacy-first mobile applications</strong>.
+          <p class="portal-desc">
+            Antibody deep learning models, custom ESP32-S3 transit PCB, and pure Rust RAW photo development.
           </p>
-          <div class="hero-actions">
-            <a href="#projects" class="btn btn-primary">Featured Projects &darr;</a>
-            <a href="#about" class="btn btn-outline">About Me</a>
-            <a href="https://github.com/naryzach" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="vertical-align: -2px; margin-right: 4px;">
-                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
-              </svg>
-              GitHub
-            </a>
-            <a href="mailto:ryan5071@gmail.com" class="btn btn-outline">Contact</a>
-          </div>
-        </div>
-      </section>
+        </a>
 
-      <!-- About Me Section -->
-      <section id="about" class="section">
-        <div class="section-header">
-          <span class="section-tag">Background</span>
-          <h2 class="section-title">About Me</h2>
-          <p class="section-desc">
-            Exploring complex technical challenges across scientific computing, physical hardware, and craftsmanship in code.
+        <!-- Portal Card: Mobile Apps -->
+        <a href="apps.html" class="portal-card">
+          <div class="portal-card-header">
+            <div class="portal-icon-title">
+              <span class="portal-icon">📱</span>
+              <span class="portal-title">Android Apps</span>
+            </div>
+            <span class="portal-arrow">&rarr;</span>
+          </div>
+          <p class="portal-desc">
+            Offline-first, privacy-respecting Android tools: Pocket Studio, SkiLog, IronLog, WeighIn, and more.
           </p>
-        </div>
+        </a>
 
-        <div class="about-grid">
-          <div class="about-text">
-            <p>
-              I am a multidisciplinary engineer who thrives when connecting disparate domains. Rather than staying confined to a single layer of the stack, I find the greatest joy in diving deep into the fundamentals: whether that means mathematical modeling of <strong>protein-antibody interactions</strong>, routing high-speed traces on a <strong>custom PCB</strong>, crafting a clean-room raw image pipeline in <strong>pure Rust</strong>, or writing <strong>offline-first Android software</strong> that respects user privacy.
-            </p>
-            <p>
-              In the biological domain, my research has focused on applying large protein language models (like <strong>ESM-2</strong> and <strong>ESM-3</strong>) and parameter-efficient fine-tuning (<strong>QLoRA</strong>) to model therapeutic antibody binding affinity against metalloproteinases such as <em>ADAM17</em> and <em>MMP9</em>.
-            </p>
-            <p>
-              In the physical world, I love bringing ideas into tangible reality—such as my wall-mounted <strong>Seattle Link Live Tracker</strong>, a custom 154&times;344&nbsp;mm circuit board driven by an ESP32-S3 that decodes real-time transit GTFS feeds and animates live trains across 115 addressable LEDs.
-            </p>
-            <p>
-              Outside of work, I am based in <strong>Seattle, Washington</strong>. You'll often find me skiing the Cascade backcountry and resorts, hiking steep alpine trails, lifting in the gym, or exploring landscapes and street architecture through the viewfinder of my camera.
-            </p>
-          </div>
-
-          <div class="about-card">
-            <div class="about-card-title">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--accent);">
-                <circle cx="12" cy="12" r="10"></circle>
-                <line x1="12" y1="16" x2="12" y2="12"></line>
-                <line x1="12" y1="8" x2="12.01" y2="8"></line>
-              </svg>
-              Quick Facts
+        <!-- Portal Card: About Me -->
+        <a href="about.html" class="portal-card">
+          <div class="portal-card-header">
+            <div class="portal-icon-title">
+              <span class="portal-icon">👤</span>
+              <span class="portal-title">About Me</span>
             </div>
-            <ul class="info-list">
-              <li class="info-item">
-                <span class="info-label">Location</span>
-                <span class="info-value">Seattle, WA &bull; Pacific Northwest</span>
-              </li>
-              <li class="info-item">
-                <span class="info-label">Focus Areas</span>
-                <span class="info-value">Computational Bio, Embedded Hardware, Systems &amp; Graphics, Android</span>
-              </li>
-              <li class="info-item">
-                <span class="info-label">Core Technologies</span>
-                <span class="info-value">Python (PyTorch), Rust, C++, KiCad, Kotlin (Compose)</span>
-              </li>
-              <li class="info-item">
-                <span class="info-label">Passions</span>
-                <span class="info-value">Backcountry Skiing, Hiking, Photography, Strength Training</span>
-              </li>
-            </ul>
+            <span class="portal-arrow">&rarr;</span>
           </div>
-        </div>
-      </section>
-
-      <!-- Featured Projects (Deep Dives) -->
-      <section id="projects" class="section">
-        <div class="section-header">
-          <span class="section-tag">Featured Engineering</span>
-          <h2 class="section-title">Projects &amp; Research</h2>
-          <p class="section-desc">
-            A selection of work spanning machine learning in biology, embedded electronics, and systems software.
+          <p class="portal-desc">
+            Background, research focus, technical philosophy, and outdoor life in the Sierra Nevada.
           </p>
-        </div>
+        </a>
 
-        <div class="featured-projects">
-
-          <!-- Project 1: Antibody Engineering -->
-          <div class="featured-project-card">
-            <div class="project-visual">
-              <img src="images/antibody-umap.png" alt="UMAP latent representation of antibody binding vs non-binding phenotypes">
+        <!-- Portal Card: Photography -->
+        <a href="photography.html" class="portal-card">
+          <div class="portal-card-header">
+            <div class="portal-icon-title">
+              <span class="portal-icon">📷</span>
+              <span class="portal-title">Photography</span>
             </div>
-            <div class="project-details">
-              <div class="project-header-meta">
-                <span class="project-domain domain-bio">Computational Biology &amp; ML</span>
-                <span class="card-tag">Research</span>
-              </div>
-              <h3 class="project-title">Deep Learning for Antibody &amp; Antigen Binding</h3>
-              <p class="project-desc">
-                Machine learning framework for predicting antibody-antigen binding affinity targeting therapeutic metalloproteinase proteases <em>ADAM17</em> and <em>MMP9</em>. Leverages evolutionary scale protein language models and parameter-efficient adapters.
-              </p>
-              <ul class="project-highlights">
-                <li>Fine-tuned <strong>ESM-2 (3B parameters)</strong> and <strong>ESM-3</strong> using QLoRA for sequence-to-affinity modeling.</li>
-                <li>Engineered CDR-H3 contextual attention mechanisms to isolate binding loop dynamics.</li>
-                <li>Mapped latent space representations using UMAP and t-SNE to discover binding phenotype clusters.</li>
-              </ul>
-              <div class="tech-tags">
-                <span class="tech-tag">Python</span>
-                <span class="tech-tag">PyTorch</span>
-                <span class="tech-tag">ESM-2 / ESM-3</span>
-                <span class="tech-tag">QLoRA</span>
-                <span class="tech-tag">BioPython</span>
-                <span class="tech-tag">UMAP</span>
-              </div>
-              <div class="project-links">
-                <a href="https://github.com/naryzach" target="_blank" rel="noopener noreferrer" class="project-link">
-                  View on GitHub &rarr;
-                </a>
-              </div>
-            </div>
+            <span class="portal-arrow">&rarr;</span>
           </div>
-
-          <!-- Project 2: Seattle Link Live Tracker -->
-          <div class="featured-project-card">
-            <div class="project-visual">
-              <img src="images/seattle-link-preview.png" alt="Seattle Link Live Tracker real-time lit PCB map output">
-            </div>
-            <div class="project-details">
-              <div class="project-header-meta">
-                <span class="project-domain domain-hardware">Embedded Hardware &amp; PCB</span>
-                <span class="card-tag">Physical Board</span>
-              </div>
-              <h3 class="project-title">Seattle Link Live Tracker</h3>
-              <p class="project-desc">
-                A wall-mountable 154&times;344&nbsp;mm 2-layer circuit board that acts as an interactive, real-time map of Seattle's Link Light Rail. Displays moving trains with fading comet tails across 39 stations on the 1 Line and 2 Line.
-              </p>
-              <ul class="project-highlights">
-                <li>Custom KiCad PCB layout generated programmatically from map coordinates in Python.</li>
-                <li>ESP32-S3 microcontroller streaming and decoding Sound Transit's <strong>GTFS-RT protobuf feed</strong> over Wi-Fi.</li>
-                <li>Drives <strong>115 SK6812MINI addressable RGB LEDs</strong> with smooth interpolation and power limiter.</li>
-              </ul>
-              <div class="tech-tags">
-                <span class="tech-tag">KiCad PCB</span>
-                <span class="tech-tag">ESP32-S3</span>
-                <span class="tech-tag">C++ / Arduino</span>
-                <span class="tech-tag">GTFS-Realtime</span>
-                <span class="tech-tag">Protobuf</span>
-                <span class="tech-tag">NeoPixel</span>
-              </div>
-              <div class="project-links">
-                <a href="https://github.com/naryzach" target="_blank" rel="noopener noreferrer" class="project-link">
-                  View Hardware &amp; Firmware &rarr;
-                </a>
-                <a href="images/seattle-link-pcb.png" target="_blank" class="project-link" style="color: var(--text-secondary);">
-                  PCB Render &rarr;
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Project 3: LightCraft -->
-          <div class="featured-project-card">
-            <div class="project-visual">
-              <img src="images/lightcraft-preview.jpg" alt="LightCraft photo editing interface developed in pure Rust">
-            </div>
-            <div class="project-details">
-              <div class="project-header-meta">
-                <span class="project-domain domain-systems">Systems &amp; Graphics</span>
-                <span class="card-tag">Rust</span>
-              </div>
-              <h3 class="project-title">LightCraft: Clean-Room RAW Engine</h3>
-              <p class="project-desc">
-                An open-source photo library and RAW developer; a clean-room reimplementation of Adobe Lightroom rebuilt in pure Rust. Delivers zero-compromise speed, non-destructive editing, and native cross-platform support.
-              </p>
-              <ul class="project-highlights">
-                <li>Native builds for macOS, Windows, and Linux, plus in-browser execution via <strong>WebAssembly</strong>.</li>
-                <li>End-to-end automatable by autonomous AI agents through an integrated <strong>Model Context Protocol (MCP)</strong> server.</li>
-                <li>High-performance color grading pipeline, curve adjustments, local masking, and lens correction.</li>
-              </ul>
-              <div class="tech-tags">
-                <span class="tech-tag">Pure Rust</span>
-                <span class="tech-tag">WebAssembly</span>
-                <span class="tech-tag">MCP</span>
-                <span class="tech-tag">RAW Imaging</span>
-                <span class="tech-tag">Color Science</span>
-                <span class="tech-tag">Cross-Platform</span>
-              </div>
-              <div class="project-links">
-                <a href="https://github.com/naryzach" target="_blank" rel="noopener noreferrer" class="project-link">
-                  View Repository &rarr;
-                </a>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </section>
-
-      <!-- Photography / Creative Work -->
-      <section id="photography" class="section">
-        <div class="section-header">
-          <span class="section-tag">Creative &amp; Visuals</span>
-          <h2 class="section-title">Behind the Lens</h2>
-          <p class="section-desc">
-            Photography is what inspired building tools like LightCraft. Here is a glimpse of high-altitude night storms, ballooning events, and travel captures.
+          <p class="portal-desc">
+            High-altitude storms, landscapes, and visual art—the inspiration behind building LightCraft.
           </p>
-        </div>
+        </a>
 
-        <div class="photo-strip">
-          <div class="photo-card">
-            <img src="images/photo-night-storm.jpg" alt="Lightning storm towering above glowing city lights">
-            <div class="photo-caption">High-altitude electrical storm towering over night city lights</div>
-          </div>
-          <div class="photo-card">
-            <img src="images/photo-balloons.jpg" alt="Vibrant hot air balloons illuminating against twilight blue sky">
-            <div class="photo-caption">Evening glow at the Hot Air Balloon Fiesta</div>
-          </div>
-        </div>
-      </section>
+      </div>
 
-      <!-- Local-First & Privacy Android Apps -->
-      <section id="apps" class="section">
-        <div class="section-header">
-          <span class="section-tag">Mobile Software</span>
-          <h2 class="section-title">Privacy-First Android Applications</h2>
-          <p class="section-desc">
-            Independent mobile applications built with Kotlin and Jetpack Compose. Designed with a local-first philosophy: zero ads, no third-party trackers, and full offline utility.
-          </p>
-        </div>
-
-        <div class="cards-grid">
-          
-          <!-- Pocket Studio -->
-          <div class="card">
-            <div class="card-header">
-              <h3 class="card-title">Pocket Studio</h3>
-              <span class="card-tag">Audio</span>
-            </div>
-            <p class="card-description">
-              A private, portable multitrack audio recorder and songwriter's workbench. Record takes, detect chords and scales, tune instruments, and optionally sync backups directly to your own personal WebDAV server.
-            </p>
-            <div class="card-footer">
-              <a href="privacy/pocketstudio.html" class="card-link">Privacy Policy &rarr;</a>
-              <a href="declarations/pocketstudio-foreground-services.html" class="card-link">Declarations &rarr;</a>
-            </div>
-          </div>
-
-          <!-- SkiLog -->
-          <div class="card">
-            <div class="card-header">
-              <h3 class="card-title">SkiLog</h3>
-              <span class="card-tag">Outdoors</span>
-            </div>
-            <p class="card-description">
-              Day log and conditions journal for ski tours and resort days. Tracks days on snow, gear, vertical drop, GPS tracks, and snowpack observations.
-            </p>
-            <div class="card-footer">
-              <a href="privacy/skilog.html" class="card-link">Privacy Policy &rarr;</a>
-              <a href="declarations/skilog-foreground-service.html" class="card-link">FGS Declaration &rarr;</a>
-            </div>
-          </div>
-
-          <!-- IronLog -->
-          <div class="card">
-            <div class="card-header">
-              <h3 class="card-title">IronLog</h3>
-              <span class="card-tag">Fitness</span>
-            </div>
-            <p class="card-description">
-              Streamlined strength training and workout tracker designed for quick logging between sets with automated rest timers and zero friction.
-            </p>
-            <div class="card-footer">
-              <a href="privacy/ironlog.html" class="card-link">Privacy Policy &rarr;</a>
-              <a href="declarations/ironlog-foreground-service.html" class="card-link">FGS Declaration &rarr;</a>
-            </div>
-          </div>
-
-          <!-- WeighIn -->
-          <div class="card">
-            <div class="card-header">
-              <h3 class="card-title">WeighIn</h3>
-              <span class="card-tag">Health</span>
-            </div>
-            <p class="card-description">
-              Bluetooth smart bathroom scale reader and weight trends companion. Syncs directly with Android Health Connect with zero cloud dependencies.
-            </p>
-            <div class="card-footer">
-              <a href="privacy/weighin.html" class="card-link">Privacy Policy &rarr;</a>
-            </div>
-          </div>
-
-          <!-- Journal -->
-          <div class="card">
-            <div class="card-header">
-              <h3 class="card-title">Journal</h3>
-              <span class="card-tag">Lifestyle</span>
-            </div>
-            <p class="card-description">
-              Private daily reflection notebook, habit streak tracker, and local voice memos with encrypted storage and zero network transmission.
-            </p>
-            <div class="card-footer">
-              <a href="privacy/journal.html" class="card-link">Privacy Policy &rarr;</a>
-            </div>
-          </div>
-
-          <!-- Recipe Collection -->
-          <div class="card">
-            <div class="card-header">
-              <h3 class="card-title">Recipe Collection</h3>
-              <span class="card-tag">Culinary</span>
-            </div>
-            <p class="card-description">
-              Zero-permission, offline digital cookbook for recipes, ingredients, step-by-step cooking timers, and meal planning.
-            </p>
-            <div class="card-footer">
-              <a href="privacy/recipecollection.html" class="card-link">Privacy Policy &rarr;</a>
-            </div>
-          </div>
-
-          <!-- Lab Manager -->
-          <div class="card">
-            <div class="card-header">
-              <h3 class="card-title">Lab Manager</h3>
-              <span class="card-tag">Research</span>
-            </div>
-            <p class="card-description">
-              Consumable inventory and reagent tracking for research laboratories, complete with camera-based barcode scanning and stock alerts.
-            </p>
-            <div class="card-footer">
-              <a href="privacy/labmanager.html" class="card-link">Privacy Policy &rarr;</a>
-            </div>
-          </div>
-
-          <!-- Gas Tracker -->
-          <div class="card">
-            <div class="card-header">
-              <h3 class="card-title">Gas Tracker</h3>
-              <span class="card-tag">Automotive</span>
-            </div>
-            <p class="card-description">
-              Fuel mileage, EV charging economy, and vehicle maintenance tracker with straightforward local statistics and log export.
-            </p>
-            <div class="card-footer">
-              <a href="privacy/gastracker.html" class="card-link">Privacy Policy &rarr;</a>
-            </div>
-          </div>
-
-        </div>
-      </section>
-
-      <!-- Technical Skills & Tooling -->
-      <section id="skills" class="section">
-        <div class="section-header">
-          <span class="section-tag">Toolkit</span>
-          <h2 class="section-title">Skills &amp; Technologies</h2>
-          <p class="section-desc">
-            Technologies and tools I use regularly in research, systems development, and hardware fabrication.
-          </p>
-        </div>
-
-        <div class="skills-grid">
-          
-          <div class="skill-category">
-            <h3 class="skill-cat-title">
-              <span style="color: #c084fc;">&bull;</span> Machine Learning &amp; Bioengineering
-            </h3>
-            <div class="skill-tags">
-              <span class="skill-pill">Python</span>
-              <span class="skill-pill">PyTorch</span>
-              <span class="skill-pill">ESM-2 / ESM-3</span>
-              <span class="skill-pill">Transformers</span>
-              <span class="skill-pill">QLoRA</span>
-              <span class="skill-pill">BioPython</span>
-              <span class="skill-pill">UMAP / t-SNE</span>
-              <span class="skill-pill">Jupyter</span>
-            </div>
-          </div>
-
-          <div class="skill-category">
-            <h3 class="skill-cat-title">
-              <span style="color: #34d399;">&bull;</span> Embedded Hardware &amp; Electronics
-            </h3>
-            <div class="skill-tags">
-              <span class="skill-pill">KiCad 9</span>
-              <span class="skill-pill">PCB Layout</span>
-              <span class="skill-pill">ESP32-S3</span>
-              <span class="skill-pill">C / C++</span>
-              <span class="skill-pill">Arduino</span>
-              <span class="skill-pill">Addressable LEDs</span>
-              <span class="skill-pill">SMD Soldering</span>
-              <span class="skill-pill">Protobuf</span>
-            </div>
-          </div>
-
-          <div class="skill-category">
-            <h3 class="skill-cat-title">
-              <span style="color: #fbbf24;">&bull;</span> Systems &amp; Graphics Programming
-            </h3>
-            <div class="skill-tags">
-              <span class="skill-pill">Rust</span>
-              <span class="skill-pill">WebAssembly (WASM)</span>
-              <span class="skill-pill">Model Context Protocol (MCP)</span>
-              <span class="skill-pill">RAW Processing</span>
-              <span class="skill-pill">Color Grading</span>
-              <span class="skill-pill">Cross-Platform</span>
-            </div>
-          </div>
-
-          <div class="skill-category">
-            <h3 class="skill-cat-title">
-              <span style="color: #38bdf8;">&bull;</span> Mobile &amp; App Development
-            </h3>
-            <div class="skill-tags">
-              <span class="skill-pill">Kotlin</span>
-              <span class="skill-pill">Jetpack Compose</span>
-              <span class="skill-pill">Android SDK</span>
-              <span class="skill-pill">SQLite / Room</span>
-              <span class="skill-pill">Bluetooth LE</span>
-              <span class="skill-pill">Health Connect</span>
-              <span class="skill-pill">Git / CI/CD</span>
-            </div>
-          </div>
-
-        </div>
-      </section>
-
-      <!-- Google Play Compliance & Privacy Hub -->
-      <section id="privacy" class="section">
-        <div class="compliance-box">
-          <h3>Google Play Store Compliance &amp; Transparency Hub</h3>
-          <p>
-            All applications distributed under the <strong>naryzach</strong> developer identity are built with privacy by design. We believe user data belongs to the user, not to advertising brokers. Review official privacy policies, data deletion instructions, and foreground service permission declarations below.
-          </p>
-          <div class="compliance-links">
-            <a href="privacy/index.html" class="btn btn-primary">
-              View All Privacy Policies &rarr;
-            </a>
-            <a href="declarations/index.html" class="btn btn-outline">
-              Google Play Declarations &amp; Video Demos &rarr;
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <!-- Contact Section -->
-      <section id="contact" class="section">
-        <div class="section-header">
-          <span class="section-tag">Get In Touch</span>
-          <h2 class="section-title">Contact &amp; Connect</h2>
-          <p class="section-desc">
-            Whether you want to discuss computational biology, collaborate on hardware or Rust projects, or have questions about my Android apps, feel free to reach out.
-          </p>
-        </div>
-
-        <div class="about-card" style="max-width: 550px;">
-          <ul class="info-list">
-            <li class="info-item">
-              <span class="info-label">Direct Email</span>
-              <span class="info-value">
-                <a href="mailto:ryan5071@gmail.com" style="color: var(--accent); text-decoration: none;">ryan5071@gmail.com</a>
-              </span>
-            </li>
-            <li class="info-item">
-              <span class="info-label">GitHub</span>
-              <span class="info-value">
-                <a href="https://github.com/naryzach" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">github.com/naryzach</a>
-              </span>
-            </li>
-            <li class="info-item">
-              <span class="info-label">Location</span>
-              <span class="info-value">Seattle, Washington</span>
-            </li>
-          </ul>
-        </div>
-      </section>
+      <!-- Quick External / Regulatory Links -->
+      <footer class="splash-footer">
+        <a href="https://github.com/naryzach" target="_blank" rel="noopener noreferrer">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" style="vertical-align: -2px;">
+            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+          </svg>
+          GitHub
+        </a>
+        <span>&bull;</span>
+        <a href="mailto:ryan5071@gmail.com">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: -2px;">
+            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+          </svg>
+          ryan5071@gmail.com
+        </a>
+        <span>&bull;</span>
+        <a href="privacy/index.html">Privacy Policies</a>
+        <span>&bull;</span>
+        <a href="declarations/index.html">Play Declarations</a>
+      </footer>
 
     </main>
-
-    <!-- Footer -->
-    <footer>
-      <div>&copy; 2026 Ryan Gustafson (naryzach). All rights reserved.</div>
-      <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
-        <a href="#about">About</a> &bull;
-        <a href="#projects">Projects</a> &bull;
-        <a href="privacy/index.html">Privacy Policies</a> &bull;
-        <a href="declarations/index.html">Play Declarations</a> &bull;
-        <a href="https://github.com/naryzach" target="_blank" rel="noopener noreferrer">GitHub</a>
-      </div>
-    </footer>
-
   </div>
+
 </body>
 </html>
