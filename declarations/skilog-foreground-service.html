@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Google Play Policy Declaration - SkiLog Foreground Service Location</title>
+  <meta name="description" content="Google Play Console Foreground Service Location permission declaration and demonstration video for SkiLog (com.naryzach.skilog).">
+  <link rel="stylesheet" href="../css/style.css">
+  <script>
+    function copyToClipboard(id, btnId) {
+      const el = document.getElementById(id);
+      const text = el.innerText || el.textContent;
+      navigator.clipboard.writeText(text).then(() => {
+        const btn = document.getElementById(btnId);
+        const originalText = btn.innerText;
+        btn.innerText = "Copied!";
+        btn.style.borderColor = "var(--success)";
+        btn.style.color = "var(--success)";
+        setTimeout(() => {
+          btn.innerText = originalText;
+          btn.style.borderColor = "";
+          btn.style.color = "";
+        }, 2000);
+      });
+    }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <nav class="nav">
+        <a href="../index.html" class="nav-brand">
+          <span>Ryan</span>
+          <span style="color: var(--text-muted); font-weight: 400;">/ naryzach</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="../index.html#apps">Apps</a></li>
+          <li><a href="../privacy/index.html">Privacy</a></li>
+          <li><a href="index.html" class="active">Declarations</a></li>
+          <li><a href="https://github.com/naryzach" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="mailto:ryan5071@gmail.com">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <div class="doc-box">
+        <div style="display: flex; gap: 0.5rem; align-items: center; margin-bottom: 0.5rem;">
+          <span class="card-tag">Google Play Declaration</span>
+          <span class="card-tag" style="background: rgba(56, 189, 248, 0.15); color: #38bdf8;">LOCATION</span>
+        </div>
+        <h1>SkiLog — Foreground Service Declaration</h1>
+        <div class="doc-meta">
+          <strong>Application ID:</strong> <code>com.naryzach.skilog</code> &bull;
+          <strong>Permission:</strong> <code>FOREGROUND_SERVICE_LOCATION</code> &bull;
+          <strong>Service:</strong> <code>com.naryzach.skilog.tracking.TrackingService</code>
+        </div>
+
+        <div class="doc-callout">
+          <p>
+            <strong>Declaration Reference:</strong> This document and demonstration video satisfy the Google Play Console requirement for the <code>FOREGROUND_SERVICE_LOCATION</code> declaration under Android 14+ (API 34/35/36).
+          </p>
+        </div>
+
+        <!-- Section 1: Task Selection -->
+        <h2>1. Play Console Selected Task</h2>
+        <p>In Google Play Console under <em>"What tasks require your app to use the FOREGROUND_SERVICE_LOCATION permission?"</em>, select:</p>
+        <div class="copy-box">
+          <div class="copy-box-header">
+            <span>TASK SELECTION</span>
+            <button class="copy-btn" id="copy-task-btn" onclick="copyToClipboard('text-task', 'copy-task-btn')">Copy</button>
+          </div>
+          <div class="copy-text" id="text-task" style="font-weight: 600; color: #38bdf8;">Background location updates</div>
+        </div>
+        <p style="margin-top: 0.75rem; font-size: 0.9rem; color: var(--text-muted);">
+          <em>Policy note: Google Play classifies real-time sports, fitness, and workout tracking (skiing, snowboarding, running, cycling) where location recording continues while the screen is turned off or device is pocketed under <strong>Background location updates</strong>.</em>
+        </p>
+
+        <!-- Section 2: Demonstration Video -->
+        <h2>2. Demonstration Video</h2>
+        <p>
+          Google Play Console requires a publicly accessible video link demonstrating user initiation, active persistent notification, background recording with screen off / home navigation, and termination:
+        </p>
+
+        <div class="url-box">
+          <code id="video-url">https://naryzach.github.io/videos/skilog-fgs-demo.mp4</code>
+          <button class="copy-btn" id="copy-video-btn" onclick="copyToClipboard('video-url', 'copy-video-btn')">Copy URL</button>
+        </div>
+
+        <div class="video-wrapper">
+          <video class="video-player" controls playsinline preload="metadata">
+            <source src="../videos/skilog-fgs-demo.mp4" type="video/mp4">
+            Your browser does not support the video tag. <a href="../videos/skilog-fgs-demo.mp4">Download video</a>.
+          </video>
+        </div>
+        <p class="video-caption">
+          <em>Video breakdown: (1) User taps "Start tracking" on the Ski tab; (2) TrackingService starts immediately, activating the real-time GPS/barometer recording engine, speedometer, and elapsed timer; (3) Status bar notification shade is expanded showing the persistent foreground notification displaying live duration, vertical descent, and run status; (4) User navigates to device home screen showing continuous background execution; (5) Notification shade is expanded from home screen confirming uninterrupted background tracking; (6) SkiLog is brought back to front and user taps "Stop" &rarr; "Finish and save", immediately terminating the foreground service and dismissing the notification.</em>
+        </p>
+
+        <!-- Section 3: Question 1 -->
+        <h2>3. Play Console Question: Describe your app's use of this permission</h2>
+        <div class="copy-box">
+          <div class="copy-box-header">
+            <span>COPY FOR PLAY CONSOLE</span>
+            <button class="copy-btn" id="copy-q1-btn" onclick="copyToClipboard('text-q1', 'copy-q1-btn')">Copy Text</button>
+          </div>
+          <div class="copy-text" id="text-q1">SkiLog is a ski and snowboard workout tracker. When the user taps 'Start tracking', the TrackingService foreground service begins recording continuous GPS coordinates, barometric elevation, and speed to automatically detect ski runs, chairlift rides, vertical descent, and top speed while the phone is locked inside a jacket pocket.</div>
+        </div>
+
+        <!-- Section 4: Question 2 -->
+        <h2>4. Play Console Question: Why the task must start immediately and cannot be paused or restarted</h2>
+        <div class="copy-box">
+          <div class="copy-box-header">
+            <span>COPY FOR PLAY CONSOLE</span>
+            <button class="copy-btn" id="copy-q2-btn" onclick="copyToClipboard('text-q2', 'copy-q2-btn')">Copy Text</button>
+          </div>
+          <div class="copy-text" id="text-q2">1. Why it must start immediately:
+Ski session recording is explicitly initiated by the user at the mountain. Tracking must start instantly to capture continuous GPS location fixes, speed, and altitude deltas. Deferring execution via background schedulers (such as WorkManager) introduces unpredictable start delays, causing the athlete to miss the beginning of downhill runs and distorting run metrics.
+
+2. Why it cannot be paused or restarted:
+Ski tracking records continuous physical descent and chairlift ascent in real time. If the operating system pauses, defers, or kills the tracking service when the user locks their screen, puts the phone in a pocket, or switches apps, GPS logging stops. This destroys run count accuracy, vertical elevation totals, chairlift detection, and trajectory data. Continuous foreground execution with a location foreground service is mandatory for uninterrupted sensor sampling.
+
+3. User visibility and lifecycle:
+The service is strictly user-initiated via 'Start tracking' and presents a persistent ongoing notification displaying real-time session duration, vertical feet, and distance. The foreground service terminates immediately when the user taps 'Stop' and confirms finishing the session.</div>
+        </div>
+
+        <!-- Section 5: Manifest Details -->
+        <h2>5. Manifest Configuration</h2>
+        <p>
+          Configured in <code>AndroidManifest.xml</code> with foreground service type:
+        </p>
+        <pre style="background: rgba(15, 23, 42, 0.6); padding: 1rem; border-radius: 8px; border: 1px solid var(--surface-border); overflow-x: auto; font-size: 0.85rem; color: var(--text-primary); margin: 1rem 0;"><code>&lt;uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" /&gt;
+&lt;uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" /&gt;
+&lt;uses-permission android:name="android.permission.FOREGROUND_SERVICE" /&gt;
+&lt;uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" /&gt;
+
+&lt;service
+    android:name=".tracking.TrackingService"
+    android:exported="false"
+    android:foregroundServiceType="location" /&gt;</code></pre>
+
+      </div>
+    </main>
+
+    <footer>
+      <div>&copy; 2026 Ryan (naryzach). All rights reserved.</div>
+      <div>
+        <a href="../index.html">Home</a> &bull;
+        <a href="../privacy/skilog.html">SkiLog Privacy Policy</a> &bull;
+        <a href="index.html">All Declarations</a> &bull;
+        <a href="https://github.com/naryzach" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
