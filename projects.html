@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Projects &amp; Research | Ryan Gustafson</title>
-  <meta name="description" content="Featured engineering and scientific research projects by Ryan Gustafson: computational biology protein language models, custom transit PCB electronics, and Rust RAW engine.">
+  <meta name="description" content="Featured engineering and scientific research projects by Ryan Gustafson: computational neuroscience channelopathies, protein language models, transit PCB electronics, and Rust systems.">
   <link rel="stylesheet" href="css/style.css">
   <link rel="icon" type="image/png" href="images/ryan-avatar.png">
 </head>
@@ -19,12 +19,12 @@
         <span>Ryan Gustafson</span>
       </a>
       <ul class="top-nav-links">
-        <li><a href="about.html">About</a></li>
+        <li><a href="about.html">About &amp; CV</a></li>
         <li><a href="projects.html" class="active">Projects</a></li>
         <li><a href="apps.html">Apps</a></li>
         <li><a href="photography.html">Photography</a></li>
         <li><a href="privacy/index.html">Privacy</a></li>
-        <li><a href="mailto:ryan5071@gmail.com">Contact</a></li>
+        <li><a href="mailto:ryangustafson@med.unr.edu">Contact</a></li>
       </ul>
     </nav>
 
@@ -33,13 +33,45 @@
       <a href="index.html" class="page-breadcrumb">&larr; Back to Home</a>
       <h1 class="page-title">Projects &amp; Research</h1>
       <p class="page-subtitle">
-        Engineering deep dives across computational biology &amp; machine learning, custom embedded PCB electronics, and high-performance systems in Rust.
+        Engineering deep dives across computational neuroscience, molecular machine learning, custom embedded PCB electronics, and pure Rust systems.
       </p>
     </header>
 
     <main class="projects-list">
       
-      <!-- Project 1: Antibody Engineering -->
+      <!-- Project 1: Hodgkin-Huxley Channelopathy Algorithm -->
+      <article class="project-item">
+        <div class="project-body">
+          <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.5rem;">
+            <span class="project-category-badge badge-bio">Computational Neuroscience &amp; Biophysics</span>
+            <span class="award-pill">&#9733; 1st Place Oral Presentation Award &bull; UNR Med Research Day</span>
+          </div>
+          <h2 class="project-h3">Diagnosing Channelopathies with the Hodgkin-Huxley Algorithm</h2>
+          <p class="project-summary">
+            Biophysical simulation and parameter estimation algorithm designed to non-invasively infer ion channel dysfunction from empirical action potential waveforms. Utilizing non-linear differential electrophysiological equations, this work models how kinetic mutations in voltage-gated sodium, potassium, and leak channels manifest in whole-cell voltage dynamics.
+          </p>
+          <ul class="project-bullets">
+            <li>Presented at the <strong>AMA Research Challenge</strong> and <strong>2024 Interim Meeting of the AMA House of Delegates</strong> Poster Showcase.</li>
+            <li>Inverted non-linear differential Hodgkin-Huxley equations to estimate parametric channel conductances (\(g_{Na}\), \(g_K\), \(g_L\)) from empirical voltage traces.</li>
+            <li>Applied to differential diagnosis of hereditary channelopathies affecting excitable neurological and cardiac tissues.</li>
+          </ul>
+          <div class="project-tech-stack">
+            <span class="project-tech-tag">Python</span>
+            <span class="project-tech-tag">MATLAB</span>
+            <span class="project-tech-tag">Hodgkin-Huxley</span>
+            <span class="project-tech-tag">Electrophysiology</span>
+            <span class="project-tech-tag">Differential Equations</span>
+            <span class="project-tech-tag">Biophysics</span>
+          </div>
+          <div class="project-btn-row">
+            <a href="about.html" class="btn-link">
+              Read in Curriculum Vitae &rarr;
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 2: Antibody Engineering -->
       <article class="project-item">
         <div class="project-img-frame">
           <img src="images/antibody-umap.png" alt="UMAP visualization of antibody binding phenotypes">
@@ -72,7 +104,7 @@
         </div>
       </article>
 
-      <!-- Project 2: Seattle Link Live Tracker -->
+      <!-- Project 3: Seattle Link Live Tracker -->
       <article class="project-item">
         <div class="project-img-frame">
           <img src="images/seattle-link-preview.png" alt="Seattle Link Live Tracker real-time lit PCB map output">
@@ -107,7 +139,7 @@
         </div>
       </article>
 
-      <!-- Project 3: LightCraft -->
+      <!-- Project 4: LightCraft -->
       <article class="project-item">
         <div class="project-img-frame">
           <img src="images/lightcraft-preview.jpg" alt="LightCraft photo editing interface developed in pure Rust">
@@ -143,10 +175,10 @@
 
     <!-- Interior Footer -->
     <footer class="site-footer">
-      <div>&copy; 2026 Ryan Gustafson (naryzach). All rights reserved.</div>
+      <div>&copy; 2026 Ryan J. Gustafson (naryzach). All rights reserved.</div>
       <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
         <a href="index.html">Home</a> &bull;
-        <a href="about.html">About</a> &bull;
+        <a href="about.html">About &amp; CV</a> &bull;
         <a href="apps.html">Apps</a> &bull;
         <a href="photography.html">Photography</a> &bull;
         <a href="privacy/index.html">Privacy</a>

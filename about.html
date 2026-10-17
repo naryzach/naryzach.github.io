@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About | Ryan Gustafson (naryzach)</title>
-  <meta name="description" content="About Ryan Gustafson — Software Engineer and Researcher based in Reno, Nevada. Computational biology, embedded PCB hardware, Rust systems, and outdoor pursuits in the Sierra Nevada.">
+  <title>About &amp; CV | Ryan Gustafson</title>
+  <meta name="description" content="Academic background, research, clinical experience, and curriculum vitae for Ryan J. Gustafson — MD/PhD Candidate in Integrative Neuroscience & Medicine at UNR Med.">
   <link rel="stylesheet" href="css/style.css">
   <link rel="icon" type="image/png" href="images/ryan-avatar.png">
 </head>
@@ -19,98 +19,216 @@
         <span>Ryan Gustafson</span>
       </a>
       <ul class="top-nav-links">
-        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="about.html" class="active">About &amp; CV</a></li>
         <li><a href="projects.html">Projects</a></li>
         <li><a href="apps.html">Apps</a></li>
         <li><a href="photography.html">Photography</a></li>
         <li><a href="privacy/index.html">Privacy</a></li>
-        <li><a href="mailto:ryan5071@gmail.com">Contact</a></li>
+        <li><a href="mailto:ryangustafson@med.unr.edu">Contact</a></li>
       </ul>
     </nav>
 
     <!-- Page Header -->
     <header class="page-header">
       <a href="index.html" class="page-breadcrumb">&larr; Back to Home</a>
-      <h1 class="page-title">About Me</h1>
+      <h1 class="page-title">Ryan J. Gustafson</h1>
       <p class="page-subtitle">
-        Bridging computational biology, embedded electronics, systems programming in Rust, and outdoor life in the Sierra Nevada.
+        MD/PhD Candidate in Integrative Neuroscience &bull; University of Nevada, Reno School of Medicine<br>
+        Physician-scientist in training bridging computational neuroscience, biophysical modeling, embedded hardware, and systems engineering.
       </p>
     </header>
 
-    <!-- Content Layout -->
+    <!-- Main Layout -->
     <main class="about-layout">
       
-      <!-- Narrative Story -->
+      <!-- Left Narrative & Timeline -->
       <section class="about-story">
         <p>
-          I am a software engineer and researcher based in <strong>Reno, Nevada</strong>. Rather than confining myself to a single layer of technology, I am driven by the challenge of mastering diverse technical domains from the ground up: from mathematical modeling of molecular interactions to routing high-speed traces on custom circuit boards and writing zero-overhead systems software.
+          I am an <strong>MD/PhD candidate in Integrative Neuroscience</strong> at the <strong>University of Nevada, Reno School of Medicine</strong>. My training sits at the interface of medicine, quantitative sciences, and computing. Having completed an <strong>M.S. in Mathematics</strong> and a <strong>triple undergraduate degree in Chemistry, Mathematics, and Biology</strong> (with a Computer Science minor), I approach clinical problems through the lens of mathematical modeling, electrophysiology, and algorithm design.
         </p>
 
         <p>
-          In <strong>computational biology and machine learning</strong>, my research has explored how evolutionary scale protein language models (such as <strong>ESM-2</strong> and <strong>ESM-3</strong>) can be fine-tuned via <strong>QLoRA</strong> to predict antibody-antigen binding affinities. By modeling CDR-H3 contextual attention and mapping high-dimensional latent spaces with UMAP and t-SNE, this work targets difficult therapeutic protease targets including <em>ADAM17</em> and <em>MMP9</em>.
+          My research spans <strong>computational neuroscience</strong> (biophysical Hodgkin-Huxley modeling to diagnose ion channelopathies from action potential dynamics, recognized with <em>1st Place Oral Presentation</em> at Medical Student Research Day 2024), <strong>molecular biophysics</strong> (tetrodotoxin-resistant sodium channel functional variation in garter snakes, peptide conformational simulations, and deep learning protein language models for antibody design), and <strong>clinical AI</strong> (evaluating generative AI in-basket tools to reduce physician burnout at Renown Health).
         </p>
 
         <p>
-          In <strong>hardware and embedded systems</strong>, I bring digital designs into physical form. My wall-mounted <strong>Seattle Link Live Tracker</strong> is a custom 154&times;344&nbsp;mm 2-layer PCB powered by an ESP32-S3 that decodes real-time transit GTFS protobuf feeds over Wi-Fi, orchestrating 115 addressable RGB LEDs with fluid comet trails and automatic brightness limiting.
+          Outside the laboratory and clinic, I am an <strong>Advanced EMT</strong>, former <strong>Head Anatomy TA</strong> who has dissected human cadavers and taught hundreds of medical and undergraduate students, and a university <strong>mathematics lecturer</strong> who taught calculus and trigonometry. I grew up in Reno skiing the Tahoe peaks since 2001, climbing with the UNR Climbing Team, building embedded electronics, and shooting landscape &amp; storm photography.
         </p>
 
-        <p>
-          In <strong>systems engineering and imaging</strong>, I created <strong>LightCraft</strong>—an open-source, clean-room reimplementation of Adobe Lightroom written entirely in <strong>pure Rust</strong>. Designed for zero-compromise raw development speed, it compiles natively for desktop platforms, runs in the browser via WebAssembly, and is automatable by autonomous AI agents via the Model Context Protocol (MCP).
-        </p>
+        <!-- Education Section -->
+        <div class="cv-section">
+          <h2 class="cv-section-title">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--accent);">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+              <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+            </svg>
+            Education
+          </h2>
 
-        <p>
-          When I step away from engineering, you will find me taking full advantage of life near <strong>Lake Tahoe and the Sierra Nevada</strong>: skiing resort lines and backcountry bowls, hiking mountain passes, lifting in the gym, and capturing storms, landscapes, and travel architecture through my camera lens.
-        </p>
-
-        <!-- Technical Skills / Toolkit Block -->
-        <div class="skills-block">
-          <h2 class="skills-cat-title">Skills &amp; Technologies</h2>
-          
-          <div style="margin-top: 1rem;">
-            <span class="info-label">Machine Learning &amp; Bioengineering</span>
-            <div class="skill-pills">
-              <span class="skill-pill">Python</span>
-              <span class="skill-pill">PyTorch</span>
-              <span class="skill-pill">ESM-2 / ESM-3</span>
-              <span class="skill-pill">Transformers</span>
-              <span class="skill-pill">QLoRA</span>
-              <span class="skill-pill">BioPython</span>
-              <span class="skill-pill">UMAP / t-SNE</span>
+          <div class="cv-timeline">
+            
+            <div class="cv-card">
+              <div class="cv-card-top">
+                <span class="cv-role">Doctor of Medicine (M.D.) &amp; Ph.D., Integrative Neuroscience</span>
+                <span class="cv-date">2023 &ndash; Present</span>
+              </div>
+              <div class="cv-org">University of Nevada, Reno School of Medicine &bull; MD/PhD Program</div>
+              <p class="cv-desc">
+                Combined physician-scientist training program. Research focusing on computational neuroscience, biophysical electrophysiology, and quantitative medicine.
+              </p>
             </div>
+
+            <div class="cv-card">
+              <div class="cv-card-top">
+                <span class="cv-role">M.S. Mathematics</span>
+                <span class="cv-date">2021 &ndash; 2023</span>
+              </div>
+              <div class="cv-org">University of Nevada, Reno &bull; Graduate School</div>
+              <p class="cv-desc">
+                Cumulative GPA: 3.84. Advanced coursework in mathematical modeling, differential equations, real analysis, and numerical methods. Lecturer and TA for undergraduate calculus.
+              </p>
+            </div>
+
+            <div class="cv-card">
+              <div class="cv-card-top">
+                <span class="cv-role">B.S. Chemistry, B.S. Mathematics, B.S. Biology (Triple Major)</span>
+                <span class="cv-date">2016 &ndash; 2020</span>
+              </div>
+              <div class="cv-org">University of Nevada, Reno &bull; College of Science &amp; Engineering</div>
+              <p class="cv-desc">
+                Minor in Computer Science. Cum Laude, Cumulative GPA: 3.93. Dean’s List all 9 semesters. Phi Kappa Phi Honor Society. Head TA for Human Anatomy Dissection Team.
+              </p>
+            </div>
+
+            <div class="cv-card">
+              <div class="cv-card-top">
+                <span class="cv-role">High School Valedictorian (1 of 272)</span>
+                <span class="cv-date">2012 &ndash; 2016</span>
+              </div>
+              <div class="cv-org">Galena High School &bull; Reno, NV</div>
+              <p class="cv-desc">Honors with Distinction, AP Scholar, Nevada All-State Academic Team.</p>
+            </div>
+
           </div>
+        </div>
 
-          <div>
-            <span class="info-label">Embedded Hardware &amp; Systems</span>
-            <div class="skill-pills">
-              <span class="skill-pill">KiCad 9 PCB</span>
-              <span class="skill-pill">ESP32-S3</span>
-              <span class="skill-pill">C / C++</span>
-              <span class="skill-pill">Rust</span>
-              <span class="skill-pill">WebAssembly (WASM)</span>
-              <span class="skill-pill">MCP Server</span>
-              <span class="skill-pill">Protobuf</span>
+        <!-- Research Highlights -->
+        <div class="cv-section">
+          <h2 class="cv-section-title">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--purple);">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="8" x2="12" y2="12"></line>
+              <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
+            Research Highlights &amp; Publications
+          </h2>
+
+          <div class="cv-timeline">
+            
+            <div class="cv-card">
+              <div class="cv-card-top">
+                <span class="cv-role">Hodgkin-Huxley Algorithm for Diagnosing Channelopathies</span>
+                <span class="cv-date">2024</span>
+              </div>
+              <div class="cv-org">Medical Student Research Day (UNR Med) &bull; AMA Research Challenge</div>
+              <p class="cv-desc">
+                Developed a biophysical simulation algorithm utilizing the Hodgkin-Huxley model to infer underlying ion channel conductances and diagnose channelopathies from empirical voltage traces.
+              </p>
+              <span class="award-pill">&#9733; 1st Place Oral Presentation Award &bull; UNR Med Research Day 2024</span>
             </div>
+
+            <div class="cv-card">
+              <div class="cv-card-top">
+                <span class="cv-role">Sodium Channel Functionality in TTX-Resistant Garter Snakes</span>
+                <span class="cv-date">2024</span>
+              </div>
+              <div class="cv-org">UNR Med Research Week &bull; UNR GSA Fall Symposium</div>
+              <p class="cv-desc">
+                Investigated and modeled voltage-gated sodium channel functional kinetics in <em>Thamnophis</em> bearing known tetrodotoxin (TTX) resistance mutations.
+              </p>
+            </div>
+
+            <div class="cv-card">
+              <div class="cv-card-top">
+                <span class="cv-role">Chapter Author: Global Notions of Mental Health</span>
+                <span class="cv-date">2024</span>
+              </div>
+              <div class="cv-org">The SAGE Encyclopedia of Mood and Anxiety Disorders</div>
+              <p class="cv-desc">
+                Co-authored “Global Dissemination of U.S.-centered Notions of Mental Health” (ed. Dara G. Friedman-Wheeler; co-authors: N. Jacobs, L. Hester, T. Baker-Hewitt, L. Valdez).
+              </p>
+            </div>
+
+            <div class="cv-card">
+              <div class="cv-card-top">
+                <span class="cv-role">Clinical Informatics &amp; Generative AI in Healthcare</span>
+                <span class="cv-date">2024 &ndash; Present</span>
+              </div>
+              <div class="cv-org">Renown Health &bull; Data &amp; Bioinformatics Department</div>
+              <p class="cv-desc">
+                Evaluated Epic’s generative-AI In-Basket tool on provider throughput and burnout reduction. Built automated PowerBI analytics dashboards across cardiology and clinical service lines.
+              </p>
+            </div>
+
           </div>
+        </div>
 
-          <div>
-            <span class="info-label">Mobile &amp; Software Development</span>
-            <div class="skill-pills">
-              <span class="skill-pill">Kotlin</span>
-              <span class="skill-pill">Jetpack Compose</span>
-              <span class="skill-pill">Android SDK</span>
-              <span class="skill-pill">SQLite / Room</span>
-              <span class="skill-pill">Bluetooth LE</span>
-              <span class="skill-pill">Health Connect</span>
-              <span class="skill-pill">Git / Linux</span>
+        <!-- Teaching & Academic Service -->
+        <div class="cv-section">
+          <h2 class="cv-section-title">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--emerald);">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+            Teaching &amp; Leadership
+          </h2>
+
+          <div class="cv-timeline">
+            
+            <div class="cv-card">
+              <div class="cv-card-top">
+                <span class="cv-role">Lecturer &amp; TA in Mathematics</span>
+                <span class="cv-date">2021 &ndash; 2023</span>
+              </div>
+              <div class="cv-org">University of Nevada, Reno &bull; Department of Mathematics</div>
+              <p class="cv-desc">
+                Independently instructed Math 181 (Calculus I), Math 127 (Trigonometry), and Math 126EE. Developed lesson plans, problem sets, and flipped classroom review sessions.
+              </p>
             </div>
+
+            <div class="cv-card">
+              <div class="cv-card-top">
+                <span class="cv-role">Head TA &amp; Cadaver Dissection Leader (Human Anatomy)</span>
+                <span class="cv-date">2018 &ndash; 2024</span>
+              </div>
+              <div class="cv-org">UNR Dept. of Biology &amp; UNR School of Medicine</div>
+              <p class="cv-desc">
+                Dissected donor cadavers for educational display; trained TA teams; instructed undergraduates, MS1 medical students, and PA students in prosection and structural anatomy with &gt;90% exam retention.
+              </p>
+            </div>
+
+            <div class="cv-card">
+              <div class="cv-card-top">
+                <span class="cv-role">Webmaster &amp; Clinical Volunteer</span>
+                <span class="cv-date">2023 &ndash; Present</span>
+              </div>
+              <div class="cv-org">UNR Med Student Outreach Clinic (SOC)</div>
+              <p class="cv-desc">
+                Managed web infrastructure, ensured HIPAA/privacy compliance, and engineered custom automation with Google Apps Script to manage patient-volunteer match tracking for free community clinics.
+              </p>
+            </div>
+
           </div>
         </div>
 
       </section>
 
-      <!-- Sidebar Quick Facts -->
+      <!-- Right Sidebar -->
       <aside class="about-sidebar">
         
+        <!-- Quick Profile Card -->
         <div class="info-card">
           <h2 class="info-card-header">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--accent);">
@@ -118,40 +236,125 @@
               <line x1="12" y1="16" x2="12" y2="12"></line>
               <line x1="12" y1="8" x2="12.01" y2="8"></line>
             </svg>
-            Quick Facts
+            Profile Summary
           </h2>
           
           <div class="info-item">
+            <span class="info-label">Degree Programs</span>
+            <span class="info-val">M.D. / Ph.D. Candidate (Integrative Neuroscience)</span>
+          </div>
+
+          <div class="info-item">
+            <span class="info-label">Institution</span>
+            <span class="info-val">University of Nevada, Reno School of Medicine</span>
+          </div>
+
+          <div class="info-item">
+            <span class="info-label">Prior Degrees</span>
+            <span class="info-val">M.S. Mathematics (3.84 GPA)<br>B.S. Chem, Math, Bio (Cum Laude, 3.93 GPA)</span>
+          </div>
+
+          <div class="info-item">
+            <span class="info-label">Clinical Credentials</span>
+            <span class="info-val">Advanced EMT (AEMT), BLS Provider</span>
+          </div>
+
+          <div class="info-item">
             <span class="info-label">Location</span>
-            <span class="info-val">Reno, Nevada &bull; Sierra Nevada</span>
-          </div>
-
-          <div class="info-item">
-            <span class="info-label">Primary Disciplines</span>
-            <span class="info-val">Computational Biology, Embedded Hardware, Systems in Rust, Android</span>
-          </div>
-
-          <div class="info-item">
-            <span class="info-label">Outdoor Pursuits</span>
-            <span class="info-val">Backcountry &amp; Resort Skiing, Mountain Hiking, Strength Training</span>
-          </div>
-
-          <div class="info-item">
-            <span class="info-label">Creative Medium</span>
-            <span class="info-val">Landscape &amp; Astrophotography (RAW)</span>
+            <span class="info-val">Reno, NV &bull; Sierra Nevada</span>
           </div>
         </div>
 
+        <!-- Certifications Card -->
+        <div class="info-card">
+          <h2 class="info-card-header">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--amber);">
+              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+            </svg>
+            Certifications
+          </h2>
+          
+          <div class="info-item">
+            <span class="info-label">Stanford Data Ocean (SDO)</span>
+            <span class="info-val">AI/ML in Precision Medicine &amp; Cloud Computing (2024)</span>
+          </div>
+
+          <div class="info-item">
+            <span class="info-label">Nevada EMS &amp; NREMT</span>
+            <span class="info-val">Advanced Emergency Medical Technician (AEMT)</span>
+          </div>
+
+          <div class="info-item">
+            <span class="info-label">FEMA Emergency Mgmt.</span>
+            <span class="info-val">Incident Command Systems (ICS-100C, 200C, 230D)</span>
+          </div>
+        </div>
+
+        <!-- Technical Stack -->
+        <div class="info-card">
+          <h2 class="info-card-header">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--accent);">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+            Technical Stack
+          </h2>
+          
+          <div class="info-item">
+            <span class="info-label">Programming Languages</span>
+            <span class="info-val">Python, Rust, C/C++, Kotlin, MATLAB, Assembly, R, LaTeX, JavaScript, Java</span>
+          </div>
+
+          <div class="info-item">
+            <span class="info-label">Hardware &amp; Electronics</span>
+            <span class="info-val">KiCad 9 PCB Design, ESP32-S3, Arduino, SMD Soldering, Electronics Repair (100+ devices)</span>
+          </div>
+
+          <div class="info-item">
+            <span class="info-label">Bio &amp; ML Tooling</span>
+            <span class="info-val">PyTorch, ESM-2/3, Transformers, QLoRA, BioPython, UMAP, t-SNE, PowerBI</span>
+          </div>
+        </div>
+
+        <!-- Personal Passions -->
+        <div class="info-card">
+          <h2 class="info-card-header">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--emerald);">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+            </svg>
+            Athletics &amp; Passions
+          </h2>
+          <div class="info-item">
+            <span class="info-label">Downhill Skiing</span>
+            <span class="info-val">Tahoe skier since 2001 &bull; Former Mt. Rose Instructor &bull; Sky Tavern Ski Patrol</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Rock Climbing</span>
+            <span class="info-val">UNR Climbing Team &bull; Lead &amp; Top Rope Belay &bull; V-5 Bouldering</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Music &amp; Languages</span>
+            <span class="info-val">Self-taught Guitar (since 2014) &bull; Conversational Spanish (San Ramón, Costa Rica)</span>
+          </div>
+        </div>
+
+        <!-- Contact Box -->
         <div class="info-card">
           <h2 class="info-card-header">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--accent);">
               <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
               <polyline points="22,6 12,13 2,6"></polyline>
             </svg>
-            Connect
+            Contact
           </h2>
           <div class="info-item">
-            <span class="info-label">Email</span>
+            <span class="info-label">Medical School Email</span>
+            <span class="info-val">
+              <a href="mailto:ryangustafson@med.unr.edu" style="color: var(--accent); text-decoration: none;">ryangustafson@med.unr.edu</a>
+            </span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Personal Email</span>
             <span class="info-val">
               <a href="mailto:ryan5071@gmail.com" style="color: var(--accent); text-decoration: none;">ryan5071@gmail.com</a>
             </span>
@@ -170,7 +373,7 @@
 
     <!-- Interior Footer -->
     <footer class="site-footer">
-      <div>&copy; 2026 Ryan Gustafson (naryzach). All rights reserved.</div>
+      <div>&copy; 2026 Ryan J. Gustafson (naryzach). All rights reserved.</div>
       <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
         <a href="index.html">Home</a> &bull;
         <a href="projects.html">Projects</a> &bull;
