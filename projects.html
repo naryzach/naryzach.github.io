@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Projects | Ryan J. Gustafson</title>
-<meta name="description" content="Software and hardware projects by Ryan J. Gustafson: a Rust RAW photo editor and an ESP32-S3 transit map PCB.">
+<meta name="description" content="Software and hardware projects by Ryan J. Gustafson: molecular visualization and bioinformatics tools in Rust, an EPUB authoring suite, a transit-map circuit board design, and open-source contributions.">
 <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
@@ -24,35 +24,97 @@
 <main id="main"><div class="wrap">
 
   <h1 class="page-title">Projects</h1>
-  <p class="page-intro">Software and hardware I build outside the laboratory: custom electronics and systems programming in Rust. Research projects are on the <a href="research.html">research page</a>, and my Android apps are <a href="apps.html">here</a>.</p>
+  <p class="page-intro">Software and hardware I build outside the laboratory, mostly in Rust and mostly begun this autumn. Each entry says how far along it is. My research is on the <a href="research.html">research page</a>, and my Android apps are <a href="apps.html">here</a>.</p>
 
-  <div class="card" style="margin-top:2rem">
-    <img class="thumb" src="images/seattle-link-preview.png" alt="Seattle Link Live Tracker: a lit circuit board showing train positions" width="352" height="264">
+  <h2>Scientific software</h2>
+
+  <div class="entry">
+    <div class="when">2026<br><span class="status">In development</span></div>
     <div>
-      <h3>Seattle Link Live Tracker</h3>
-      <p>A wall-mountable 154&times;344 mm, two-layer circuit board that acts as an interactive, real-time map of Seattle&rsquo;s Link Light Rail. It shows moving trains with fading comet tails across 39 stations on the 1 Line and 2 Line.</p>
-      <ul>
-        <li>KiCad PCB layout generated programmatically from map coordinates in Python.</li>
-        <li>ESP32-S3 microcontroller that streams and decodes Sound Transit&rsquo;s GTFS-RT protobuf feed over Wi-Fi.</li>
-        <li>Drives 115 SK6812MINI addressable RGB LEDs with smooth interpolation and automatic power limiting.</li>
-      </ul>
-      <ul class="chips"><li>KiCad 9</li><li>ESP32-S3</li><li>C++ / Arduino</li><li>GTFS-Realtime</li><li>Protobuf</li><li>NeoPixel</li></ul>
-      <p class="more"><a href="https://github.com/naryzach">Hardware and firmware on GitHub</a> <a href="images/seattle-link-pcb.png">PCB render</a></p>
+      <h3>OxideMol</h3>
+      <p class="where">Molecular visualization and structure curation</p>
+      <p>An open-source molecular graphics program written in Rust, in the spirit of PyMOL, with hardware-accelerated OpenGL rendering and an immediate-mode interface. It reads PDB, mmCIF, SDF and MOL, Mol2, XYZ, GROMACS GRO and AutoDock PDBQT files and draws cartoon, stick and other representations.</p>
+      <ul class="chips"><li>Rust</li><li>OpenGL</li><li>Structural biology</li></ul>
+      <p class="more"><a href="https://github.com/naryzach/oxidemol">Source on GitHub</a></p>
     </div>
   </div>
 
-  <div class="card">
-    <img class="thumb" src="images/lightcraft-preview.jpg" alt="LightCraft, a RAW photo editor written in Rust" width="352" height="264">
+  <div class="entry">
+    <div class="when">2026<br><span class="status">Prototype</span></div>
     <div>
-      <h3>LightCraft: a clean-room RAW engine</h3>
-      <p>An open-source photo library and RAW developer: a clean-room reimplementation of a Lightroom-style workflow, written from scratch in pure Rust, with fast, non-destructive editing and native cross-platform builds.</p>
-      <ul>
-        <li>Native builds for macOS, Windows and Linux, plus in-browser execution through WebAssembly.</li>
-        <li>Automatable end to end by AI agents through an integrated Model Context Protocol (MCP) server.</li>
-        <li>High-performance color grading pipeline, curve adjustments, localized masking, and lens correction.</li>
-      </ul>
-      <ul class="chips"><li>Rust</li><li>WebAssembly</li><li>MCP</li><li>RAW imaging</li><li>Color science</li></ul>
-      <p class="more"><a href="https://github.com/naryzach">Repository on GitHub</a></p>
+      <h3>Neurosnap-RS</h3>
+      <p class="where">Structural bioinformatics workbench</p>
+      <p>A web workbench and command-line tool in Rust, inspired by Neurosnap.ai, for working with protein structures and sequences: PDB and mmCIF parsing, sequence and SMILES calculators, an in-browser 3D viewer, and a job store. The interface and analysis code stay separate from the deep-learning model weights, which run as separate GPU services.</p>
+      <ul class="chips"><li>Rust</li><li>WebGL</li><li>Protein design tooling</li></ul>
+    </div>
+  </div>
+
+  <h2>Tools and creative software</h2>
+
+  <div class="entry">
+    <div class="when">2026<br><span class="status">Early but working</span></div>
+    <div>
+      <h3>Colophon</h3>
+      <p class="where">Authoring suite for interactive fixed-layout books</p>
+      <p>An open-source, cross-platform editor for fixed-layout EPUB 3 books, written in Rust with a web-based editing interface. It edits visually, previews pages, exports valid EPUB 3, and imports PubCoder, iBooks Author and several other formats.</p>
+      <ul class="chips"><li>Rust</li><li>EPUB 3</li><li>Accessibility</li></ul>
+      <p class="more"><a href="https://github.com/naryzach/colophon">Source on GitHub</a></p>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="when">2026<br><span class="status">In development</span></div>
+    <div>
+      <h3>Woodshed</h3>
+      <p class="where">Guitar and piano practice game</p>
+      <p>A real-time game and practice coach for Windows and macOS. It listens to a guitar through an audio interface, or to a MIDI keyboard, and offers an arcade mode and a deliberate-practice mode.</p>
+      <ul class="chips"><li>Rust</li><li>Real-time audio</li></ul>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="when">2024</div>
+    <div>
+      <h3>Student Outreach Clinic match tracking</h3>
+      <p class="where">University of Nevada, Reno School of Medicine</p>
+      <p>Google Apps Script automation for the free student-run clinics: Forms and Sheets scripts that track patient and volunteer matches, built while I was the clinic&rsquo;s webmaster.</p>
+      <ul class="chips"><li>Google Apps Script</li><li>Privacy compliance</li></ul>
+    </div>
+  </div>
+
+  <h2>Hardware and systems</h2>
+
+  <div class="entry">
+    <div class="when">2026<br><span class="status">Design only</span></div>
+    <div>
+      <h3>Seattle Link Live Tracker</h3>
+      <p class="where">Circuit board design and firmware</p>
+      <p>A design for a wall-mountable circuit board that maps Seattle&rsquo;s Link light rail in real time. Each station has an LED, and a moving dot with a fading tail marks every 1 Line and 2 Line train. An ESP32-S3 would fetch Sound Transit&rsquo;s real-time vehicle feed over Wi-Fi and drive about a hundred addressable LEDs. The KiCad layout is generated from map coordinates in Python. <strong>The board has not been built yet</strong>; the images are a simulation of its output.</p>
+      <ul class="chips"><li>KiCad 9</li><li>ESP32-S3</li><li>GTFS-Realtime</li><li>Python</li></ul>
+      <p class="more"><a href="images/seattle-link-preview.png">Simulated output</a> <a href="images/seattle-link-pcb.png">PCB render</a></p>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="when">2026<br><span class="status">Early stage</span></div>
+    <div>
+      <h3>OpenDarwinBoot</h3>
+      <p class="where">Open-source macOS graphics driver research</p>
+      <p>An early-stage effort toward an open-source macOS graphics driver stack for the NVIDIA GeForce GTX 1660 Ti (Turing), developed on a Proxmox host with GPU passthrough. The longer-term aim is a tool that profiles a PC and builds a matching boot disk.</p>
+      <ul class="chips"><li>Rust</li><li>Kernel and driver research</li></ul>
+    </div>
+  </div>
+
+  <h2>Open-source contributions</h2>
+
+  <div class="entry">
+    <div class="when">2026</div>
+    <div>
+      <h3>LightCraft</h3>
+      <p class="where">Created by <a href="https://github.com/storytold/lightcraft">storytold</a> and contributors</p>
+      <p>LightCraft is an open-source photo library and RAW developer written in Rust. I did not build it; my contribution is small. I added a camera-name alias so that Canon EOS R6 Mark II files are recognized, a three-line change that is part of the project.</p>
+      <ul class="chips"><li>Rust</li><li>RAW imaging</li></ul>
+      <p class="more"><a href="https://github.com/storytold/lightcraft">Project on GitHub</a></p>
     </div>
   </div>
 
