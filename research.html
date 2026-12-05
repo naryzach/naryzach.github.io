@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research | Ryan J. Gustafson</title>
+<meta name="description" content="Research of Ryan J. Gustafson: generative design of selective TIMP3 binders for metalloproteinases, Hodgkin-Huxley modeling of ion channels, and clinical informatics.">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+  <a class="brand" href="index.html">Ryan J. Gustafson</a>
+  <nav class="site-nav" aria-label="Main">
+    <a href="research.html" aria-current="page">Research</a>
+    <a href="publications.html">Publications</a>
+    <a href="about.html">CV</a>
+    <a href="projects.html">Projects</a>
+    <a href="apps.html">Apps</a>
+    <a href="photography.html">Photography</a>
+  </nav>
+</div></header>
+
+<main id="main"><div class="wrap">
+
+  <h1 class="page-title">Research</h1>
+  <p class="page-intro">Computational and experimental work on proteins and ion channels, from a mathematics-first background. Talks, posters and abstracts are listed under <a href="publications.html">publications</a>.</p>
+
+  <h2>Selective binders for matrix metalloproteinases</h2>
+  <p class="muted small">Raeeszadeh-Sarmazdeh Laboratory, Chemical and Materials Engineering, University of Nevada, Reno &middot; 2025 to present</p>
+  <p>MMP9 is associated with tumor invasion, while its close relative MMP2 helps maintain basement membranes, and broad-spectrum metalloproteinase inhibitors have not succeeded clinically. How a binder tells two nearly identical active sites apart is an open structural question. TIMP3 is a natural inhibitor that enters these active sites through a set of loops, which makes it a scaffold for testing whether loop sequence and geometry can shift its preference.</p>
+  <p>I redesign the TIMP3 loops with generative models (RFdiffusion for backbones, ProteinMPNN for sequences, AlphaFold3 co-folding for structure), rank candidates with a self-normalized score, and test synthesized variants by yeast surface display and flow cytometry against MMP2, MMP9, MMP3 and ADAM17.</p>
+  <p><strong>Where it stands.</strong> In first-generation screens the variants designed for MMP9 preference bound MMP9 more than MMP2, but wild-type TIMP3 showed the same direction, so the preference cannot yet be attributed to the redesign, and AlphaFold3 interface metrics did not explain it. Next steps are replication on separate days, soluble protein production with activity assays, and a protein language model trained on sequencing data from sorted libraries to score candidate loops for a second design generation.</p>
+  <ul class="chips">
+    <li>RFdiffusion</li><li>ProteinMPNN</li><li>AlphaFold3</li><li>ESM-C</li><li>Yeast surface display</li><li>Flow cytometry</li>
+  </ul>
+
+  <h2>Ion-channel modeling</h2>
+  <p class="muted small">Applied mathematics, University of Nevada, Reno &middot; 2021 to 2023</p>
+  <p>For my master&rsquo;s thesis I fitted Hodgkin-Huxley models to action potentials recorded from garter snake muscle, to ask whether the mutations that make some snakes resistant to tetrodotoxin leave a measurable mark on the electrical signal. Sodium conductance was lower in snakes carrying a resistance mutation than in snakes with the ancestral channel, and two further model parameters pointed the same way.</p>
+  <p>The same idea, estimating channel conductances from a recorded voltage trace instead of a whole-cell patch-clamp experiment, is the basis of an algorithm for diagnosing channelopathies from empirical action potentials. It was presented at Medical Student Research Day 2024 (first place, oral presentation) and the AMA Research Challenge.</p>
+  <ul class="chips">
+    <li>Python</li><li>MATLAB</li><li>R</li><li>Hodgkin-Huxley</li><li>Electrophysiology</li><li>Differential equations</li>
+  </ul>
+  <p><a href="https://hdl.handle.net/11714/8566">Read the thesis</a> &middot; <a href="https://doi.org/10.48448/8ak5-e002">AMA Research Challenge poster</a></p>
+
+  <h2>Earlier computational work</h2>
+  <div class="card">
+    <img class="thumb" src="images/antibody-umap.png" alt="UMAP visualization of antibody binding phenotypes" width="352" height="264">
+    <div>
+      <h3>Deep learning for antibody and antigen binding</h3>
+      <p>Machine learning research predicting antibody-antigen binding affinity for the therapeutic metalloproteinase targets ADAM17 and MMP9, using evolutionary-scale protein language models and parameter-efficient fine-tuning.</p>
+      <ul>
+        <li>Fine-tuned ESM-2 (3B parameters) and ESM-3 with QLoRA for sequence-to-affinity modeling.</li>
+        <li>Engineered CDR-H3 contextual attention mechanisms to isolate binding-loop dynamics.</li>
+        <li>Mapped latent-space representations with UMAP and t-SNE to find binding-phenotype clusters.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>Clinical informatics</h2>
+  <div class="entry">
+    <div class="when">2024</div>
+    <div>
+      <h3>Data analyst, Renown Health</h3>
+      <p class="where">Data and Bioinformatics Department, Reno, Nevada</p>
+      <p>Evaluated Epic&rsquo;s generative-AI In-Basket tool for its effect on provider throughput and burnout, and built automated PowerBI dashboards across cardiology and other clinical service lines.</p>
+    </div>
+  </div>
+
+</div></main>
+
+<footer class="site-footer"><div class="wrap">
+  <p>&copy; 2026 Ryan J. Gustafson</p>
+  <p><a href="privacy/index.html">App privacy policies</a> &middot; <a href="declarations/index.html">Play Store declarations</a> &middot; <a href="https://github.com/naryzach">GitHub</a> &middot; <a href="https://orcid.org/0009-0003-2152-9624">ORCID</a></p>
+</div></footer>
+</body>
+</html>

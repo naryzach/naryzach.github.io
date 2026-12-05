@@ -1,191 +1,66 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Projects &amp; Research | Ryan Gustafson</title>
-  <meta name="description" content="Featured engineering and scientific research projects by Ryan Gustafson: computational neuroscience channelopathies, protein language models, transit PCB electronics, and Rust systems.">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="icon" type="image/png" href="images/ryan-avatar.png">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects | Ryan J. Gustafson</title>
+<meta name="description" content="Software and hardware projects by Ryan J. Gustafson: a Rust RAW photo editor and an ESP32-S3 transit map PCB.">
+<link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-  
-  <div class="page-container">
-    
-    <!-- Top Nav -->
-    <nav class="top-nav">
-      <a href="index.html" class="top-brand">
-        <img src="images/ryan-avatar.png" alt="Ryan Gustafson">
-        <span>Ryan Gustafson</span>
-      </a>
-      <ul class="top-nav-links">
-        <li><a href="about.html">About &amp; CV</a></li>
-        <li><a href="projects.html" class="active">Projects</a></li>
-        <li><a href="apps.html">Apps</a></li>
-        <li><a href="photography.html">Photography</a></li>
-        <li><a href="privacy/index.html">Privacy</a></li>
-        <li><a href="mailto:ryangustafson@med.unr.edu">Contact</a></li>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+  <a class="brand" href="index.html">Ryan J. Gustafson</a>
+  <nav class="site-nav" aria-label="Main">
+    <a href="research.html">Research</a>
+    <a href="publications.html">Publications</a>
+    <a href="about.html">CV</a>
+    <a href="projects.html" aria-current="page">Projects</a>
+    <a href="apps.html">Apps</a>
+    <a href="photography.html">Photography</a>
+  </nav>
+</div></header>
+
+<main id="main"><div class="wrap">
+
+  <h1 class="page-title">Projects</h1>
+  <p class="page-intro">Software and hardware I build outside the laboratory: custom electronics and systems programming in Rust. Research projects are on the <a href="research.html">research page</a>, and my Android apps are <a href="apps.html">here</a>.</p>
+
+  <div class="card" style="margin-top:2rem">
+    <img class="thumb" src="images/seattle-link-preview.png" alt="Seattle Link Live Tracker: a lit circuit board showing train positions" width="352" height="264">
+    <div>
+      <h3>Seattle Link Live Tracker</h3>
+      <p>A wall-mountable 154&times;344 mm, two-layer circuit board that acts as an interactive, real-time map of Seattle&rsquo;s Link Light Rail. It shows moving trains with fading comet tails across 39 stations on the 1 Line and 2 Line.</p>
+      <ul>
+        <li>KiCad PCB layout generated programmatically from map coordinates in Python.</li>
+        <li>ESP32-S3 microcontroller that streams and decodes Sound Transit&rsquo;s GTFS-RT protobuf feed over Wi-Fi.</li>
+        <li>Drives 115 SK6812MINI addressable RGB LEDs with smooth interpolation and automatic power limiting.</li>
       </ul>
-    </nav>
-
-    <!-- Page Header -->
-    <header class="page-header">
-      <a href="index.html" class="page-breadcrumb">&larr; Back to Home</a>
-      <h1 class="page-title">Projects &amp; Research</h1>
-      <p class="page-subtitle">
-        Engineering deep dives across computational neuroscience, molecular machine learning, custom embedded PCB electronics, and pure Rust systems.
-      </p>
-    </header>
-
-    <main class="projects-list">
-      
-      <!-- Project 1: Hodgkin-Huxley Channelopathy Algorithm -->
-      <article class="project-item">
-        <div class="project-body">
-          <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.5rem;">
-            <span class="project-category-badge badge-bio">Computational Neuroscience &amp; Biophysics</span>
-            <span class="award-pill">&#9733; 1st Place Oral Presentation Award &bull; UNR Med Research Day</span>
-          </div>
-          <h2 class="project-h3">Diagnosing Channelopathies with the Hodgkin-Huxley Algorithm</h2>
-          <p class="project-summary">
-            Biophysical simulation and parameter estimation algorithm designed to non-invasively infer ion channel dysfunction from empirical action potential waveforms. Utilizing non-linear differential electrophysiological equations, this work models how kinetic mutations in voltage-gated sodium, potassium, and leak channels manifest in whole-cell voltage dynamics.
-          </p>
-          <ul class="project-bullets">
-            <li>Presented at the <strong>AMA Research Challenge</strong> and <strong>2024 Interim Meeting of the AMA House of Delegates</strong> Poster Showcase.</li>
-            <li>Inverted non-linear differential Hodgkin-Huxley equations to estimate parametric channel conductances (\(g_{Na}\), \(g_K\), \(g_L\)) from empirical voltage traces.</li>
-            <li>Applied to differential diagnosis of hereditary channelopathies affecting excitable neurological and cardiac tissues.</li>
-          </ul>
-          <div class="project-tech-stack">
-            <span class="project-tech-tag">Python</span>
-            <span class="project-tech-tag">MATLAB</span>
-            <span class="project-tech-tag">Hodgkin-Huxley</span>
-            <span class="project-tech-tag">Electrophysiology</span>
-            <span class="project-tech-tag">Differential Equations</span>
-            <span class="project-tech-tag">Biophysics</span>
-          </div>
-          <div class="project-btn-row">
-            <a href="about.html" class="btn-link">
-              Read in Curriculum Vitae &rarr;
-            </a>
-          </div>
-        </div>
-      </article>
-
-      <!-- Project 2: Antibody Engineering -->
-      <article class="project-item">
-        <div class="project-img-frame">
-          <img src="images/antibody-umap.png" alt="UMAP visualization of antibody binding phenotypes">
-        </div>
-        <div class="project-body">
-          <span class="project-category-badge badge-bio">Computational Biology &amp; ML</span>
-          <h2 class="project-h3">Deep Learning for Antibody &amp; Antigen Binding</h2>
-          <p class="project-summary">
-            Machine learning research predicting antibody-antigen binding affinity targeting therapeutic metalloproteinase proteases <em>ADAM17</em> and <em>MMP9</em>. Leverages evolutionary scale protein language models, parameter-efficient fine-tuning, and latent space representation analysis.
-          </p>
-          <ul class="project-bullets">
-            <li>Fine-tuned <strong>ESM-2 (3B parameters)</strong> and <strong>ESM-3</strong> using QLoRA for sequence-to-affinity modeling.</li>
-            <li>Engineered CDR-H3 contextual attention mechanisms to isolate binding loop dynamics.</li>
-            <li>Mapped latent space representations using UMAP and t-SNE to discover binding phenotype clusters.</li>
-          </ul>
-          <div class="project-tech-stack">
-            <span class="project-tech-tag">Python</span>
-            <span class="project-tech-tag">PyTorch</span>
-            <span class="project-tech-tag">ESM-2 / ESM-3</span>
-            <span class="project-tech-tag">QLoRA</span>
-            <span class="project-tech-tag">BioPython</span>
-            <span class="project-tech-tag">UMAP</span>
-            <span class="project-tech-tag">t-SNE</span>
-          </div>
-          <div class="project-btn-row">
-            <a href="https://github.com/naryzach" target="_blank" rel="noopener noreferrer" class="btn-link">
-              View on GitHub &rarr;
-            </a>
-          </div>
-        </div>
-      </article>
-
-      <!-- Project 3: Seattle Link Live Tracker -->
-      <article class="project-item">
-        <div class="project-img-frame">
-          <img src="images/seattle-link-preview.png" alt="Seattle Link Live Tracker real-time lit PCB map output">
-        </div>
-        <div class="project-body">
-          <span class="project-category-badge badge-hardware">Embedded Hardware &amp; PCB</span>
-          <h2 class="project-h3">Seattle Link Live Tracker</h2>
-          <p class="project-summary">
-            A wall-mountable 154&times;344&nbsp;mm 2-layer circuit board that acts as an interactive, real-time map of Seattle's Link Light Rail. Displays moving trains with fading comet tails across 39 stations on the 1 Line and 2 Line.
-          </p>
-          <ul class="project-bullets">
-            <li>Custom KiCad PCB layout generated programmatically from map coordinates in Python.</li>
-            <li>ESP32-S3 microcontroller streaming and decoding Sound Transit's <strong>GTFS-RT protobuf feed</strong> over Wi-Fi.</li>
-            <li>Drives <strong>115 SK6812MINI addressable RGB LEDs</strong> with smooth interpolation and automatic power limiting.</li>
-          </ul>
-          <div class="project-tech-stack">
-            <span class="project-tech-tag">KiCad 9 PCB</span>
-            <span class="project-tech-tag">ESP32-S3</span>
-            <span class="project-tech-tag">C++ / Arduino</span>
-            <span class="project-tech-tag">GTFS-Realtime</span>
-            <span class="project-tech-tag">Protobuf</span>
-            <span class="project-tech-tag">NeoPixel</span>
-          </div>
-          <div class="project-btn-row">
-            <a href="https://github.com/naryzach" target="_blank" rel="noopener noreferrer" class="btn-link">
-              View Hardware &amp; Firmware &rarr;
-            </a>
-            <a href="images/seattle-link-pcb.png" target="_blank" class="btn-link" style="background: transparent; color: var(--text-secondary); border-color: var(--border);">
-              View PCB Render &rarr;
-            </a>
-          </div>
-        </div>
-      </article>
-
-      <!-- Project 4: LightCraft -->
-      <article class="project-item">
-        <div class="project-img-frame">
-          <img src="images/lightcraft-preview.jpg" alt="LightCraft photo editing interface developed in pure Rust">
-        </div>
-        <div class="project-body">
-          <span class="project-category-badge badge-systems">Systems &amp; Graphics</span>
-          <h2 class="project-h3">LightCraft: Clean-Room RAW Engine</h2>
-          <p class="project-summary">
-            An open-source photo library and RAW developer; a clean-room reimplementation of Adobe Lightroom rebuilt from scratch in pure Rust. Delivers zero-compromise performance, non-destructive editing, and native cross-platform execution.
-          </p>
-          <ul class="project-bullets">
-            <li>Native builds for macOS, Windows, and Linux, plus in-browser execution via <strong>WebAssembly</strong>.</li>
-            <li>End-to-end automatable by autonomous AI agents through an integrated <strong>Model Context Protocol (MCP)</strong> server.</li>
-            <li>High-performance color grading pipeline, curve adjustments, localized masking, and lens correction.</li>
-          </ul>
-          <div class="project-tech-stack">
-            <span class="project-tech-tag">Pure Rust</span>
-            <span class="project-tech-tag">WebAssembly</span>
-            <span class="project-tech-tag">MCP</span>
-            <span class="project-tech-tag">RAW Imaging</span>
-            <span class="project-tech-tag">Color Science</span>
-            <span class="project-tech-tag">Cross-Platform</span>
-          </div>
-          <div class="project-btn-row">
-            <a href="https://github.com/naryzach" target="_blank" rel="noopener noreferrer" class="btn-link">
-              View Repository &rarr;
-            </a>
-          </div>
-        </div>
-      </article>
-
-    </main>
-
-    <!-- Interior Footer -->
-    <footer class="site-footer">
-      <div>&copy; 2026 Ryan J. Gustafson (naryzach). All rights reserved.</div>
-      <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
-        <a href="index.html">Home</a> &bull;
-        <a href="about.html">About &amp; CV</a> &bull;
-        <a href="apps.html">Apps</a> &bull;
-        <a href="photography.html">Photography</a> &bull;
-        <a href="privacy/index.html">Privacy</a>
-      </div>
-    </footer>
-
+      <ul class="chips"><li>KiCad 9</li><li>ESP32-S3</li><li>C++ / Arduino</li><li>GTFS-Realtime</li><li>Protobuf</li><li>NeoPixel</li></ul>
+      <p class="more"><a href="https://github.com/naryzach">Hardware and firmware on GitHub</a> <a href="images/seattle-link-pcb.png">PCB render</a></p>
+    </div>
   </div>
 
+  <div class="card">
+    <img class="thumb" src="images/lightcraft-preview.jpg" alt="LightCraft, a RAW photo editor written in Rust" width="352" height="264">
+    <div>
+      <h3>LightCraft: a clean-room RAW engine</h3>
+      <p>An open-source photo library and RAW developer: a clean-room reimplementation of a Lightroom-style workflow, written from scratch in pure Rust, with fast, non-destructive editing and native cross-platform builds.</p>
+      <ul>
+        <li>Native builds for macOS, Windows and Linux, plus in-browser execution through WebAssembly.</li>
+        <li>Automatable end to end by AI agents through an integrated Model Context Protocol (MCP) server.</li>
+        <li>High-performance color grading pipeline, curve adjustments, localized masking, and lens correction.</li>
+      </ul>
+      <ul class="chips"><li>Rust</li><li>WebAssembly</li><li>MCP</li><li>RAW imaging</li><li>Color science</li></ul>
+      <p class="more"><a href="https://github.com/naryzach">Repository on GitHub</a></p>
+    </div>
+  </div>
+
+</div></main>
+
+<footer class="site-footer"><div class="wrap">
+  <p>&copy; 2026 Ryan J. Gustafson</p>
+  <p><a href="privacy/index.html">App privacy policies</a> &middot; <a href="declarations/index.html">Play Store declarations</a> &middot; <a href="https://github.com/naryzach">GitHub</a> &middot; <a href="https://orcid.org/0009-0003-2152-9624">ORCID</a></p>
+</div></footer>
 </body>
 </html>

@@ -1,188 +1,67 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Android Apps | Ryan Gustafson</title>
-  <meta name="description" content="Privacy-first, local-first Android applications developed by Ryan Gustafson (naryzach). Pocket Studio, SkiLog, IronLog, WeighIn, Journal, Recipe Collection, and more.">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="icon" type="image/png" href="images/ryan-avatar.png">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Android Apps | Ryan J. Gustafson</title>
+<meta name="description" content="Offline-first, privacy-respecting Android apps by Ryan J. Gustafson, with privacy policies and Google Play declarations.">
+<link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-  
-  <div class="page-container">
-    
-    <!-- Top Nav -->
-    <nav class="top-nav">
-      <a href="index.html" class="top-brand">
-        <img src="images/ryan-avatar.png" alt="Ryan Gustafson">
-        <span>Ryan Gustafson</span>
-      </a>
-      <ul class="top-nav-links">
-        <li><a href="about.html">About &amp; CV</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="apps.html" class="active">Apps</a></li>
-        <li><a href="photography.html">Photography</a></li>
-        <li><a href="privacy/index.html">Privacy</a></li>
-        <li><a href="mailto:ryangustafson@med.unr.edu">Contact</a></li>
-      </ul>
-    </nav>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+  <a class="brand" href="index.html">Ryan J. Gustafson</a>
+  <nav class="site-nav" aria-label="Main">
+    <a href="research.html">Research</a>
+    <a href="publications.html">Publications</a>
+    <a href="about.html">CV</a>
+    <a href="projects.html">Projects</a>
+    <a href="apps.html" aria-current="page">Apps</a>
+    <a href="photography.html">Photography</a>
+  </nav>
+</div></header>
 
-    <!-- Page Header -->
-    <header class="page-header">
-      <a href="index.html" class="page-breadcrumb">&larr; Back to Home</a>
-      <h1 class="page-title">Android Applications</h1>
-      <p class="page-subtitle">
-        Independent mobile applications engineered with a local-first philosophy. Built in Kotlin with Jetpack Compose: zero ads, no third-party trackers, and full offline utility.
-      </p>
-    </header>
+<main id="main"><div class="wrap">
 
-    <main class="apps-grid">
-      
-      <!-- Pocket Studio -->
-      <div class="app-card">
-        <div class="app-card-top">
-          <h2 class="app-name">Pocket Studio</h2>
-          <span class="app-tag">Audio</span>
-        </div>
-        <p class="app-desc">
-          A private multitrack audio recorder and songwriter's workbench. Record takes, detect chords and musical scales, tune instruments, and optionally sync backups directly to your personal WebDAV server.
-        </p>
-        <div class="app-links">
-          <a href="privacy/pocketstudio.html" class="app-link">Privacy Policy &rarr;</a>
-          <a href="declarations/pocketstudio-foreground-services.html" class="app-link">Declarations &rarr;</a>
-        </div>
-      </div>
+  <h1 class="page-title">Android apps</h1>
+  <p class="page-intro">Independent mobile applications built with a local-first philosophy in Kotlin and Jetpack Compose: no ads, no third-party trackers, and full offline use.</p>
 
-      <!-- SkiLog -->
-      <div class="app-card">
-        <div class="app-card-top">
-          <h2 class="app-name">SkiLog</h2>
-          <span class="app-tag">Outdoors</span>
-        </div>
-        <p class="app-desc">
-          Day log and conditions journal for ski tours and resort days. Tracks days on snow, gear, vertical drop, GPS routes, and snowpack observations across the mountains.
-        </p>
-        <div class="app-links">
-          <a href="privacy/skilog.html" class="app-link">Privacy Policy &rarr;</a>
-          <a href="declarations/skilog-foreground-service.html" class="app-link">FGS Declaration &rarr;</a>
-        </div>
-      </div>
-
-      <!-- IronLog -->
-      <div class="app-card">
-        <div class="app-card-top">
-          <h2 class="app-name">IronLog</h2>
-          <span class="app-tag">Fitness</span>
-        </div>
-        <p class="app-desc">
-          Streamlined strength training and workout tracker designed for fast logging between sets with automated rest timers, progressive overload notes, and zero clutter.
-        </p>
-        <div class="app-links">
-          <a href="privacy/ironlog.html" class="app-link">Privacy Policy &rarr;</a>
-          <a href="declarations/ironlog-foreground-service.html" class="app-link">FGS Declaration &rarr;</a>
-        </div>
-      </div>
-
-      <!-- WeighIn -->
-      <div class="app-card">
-        <div class="app-card-top">
-          <h2 class="app-name">WeighIn</h2>
-          <span class="app-tag">Health</span>
-        </div>
-        <p class="app-desc">
-          Bluetooth smart bathroom scale reader and weight trends companion. Syncs directly with Android Health Connect with zero third-party cloud dependencies.
-        </p>
-        <div class="app-links">
-          <a href="privacy/weighin.html" class="app-link">Privacy Policy &rarr;</a>
-        </div>
-      </div>
-
-      <!-- Journal -->
-      <div class="app-card">
-        <div class="app-card-top">
-          <h2 class="app-name">Journal</h2>
-          <span class="app-tag">Lifestyle</span>
-        </div>
-        <p class="app-desc">
-          Private daily reflection notebook, habit streak tracker, and local voice memos with encrypted storage, mood trends, and zero network transmission.
-        </p>
-        <div class="app-links">
-          <a href="privacy/journal.html" class="app-link">Privacy Policy &rarr;</a>
-        </div>
-      </div>
-
-      <!-- Recipe Collection -->
-      <div class="app-card">
-        <div class="app-card-top">
-          <h2 class="app-name">Recipe Collection</h2>
-          <span class="app-tag">Culinary</span>
-        </div>
-        <p class="app-desc">
-          Zero-permission, offline digital cookbook for your favorite recipes, ingredients, step-by-step cooking timers, and meal planning.
-        </p>
-        <div class="app-links">
-          <a href="privacy/recipecollection.html" class="app-link">Privacy Policy &rarr;</a>
-        </div>
-      </div>
-
-      <!-- Lab Manager -->
-      <div class="app-card">
-        <div class="app-card-top">
-          <h2 class="app-name">Lab Manager</h2>
-          <span class="app-tag">Research</span>
-        </div>
-        <p class="app-desc">
-          Consumable inventory and reagent tracking for scientific laboratories, complete with camera-based barcode scanning and stock level alerts.
-        </p>
-        <div class="app-links">
-          <a href="privacy/labmanager.html" class="app-link">Privacy Policy &rarr;</a>
-        </div>
-      </div>
-
-      <!-- Gas Tracker -->
-      <div class="app-card">
-        <div class="app-card-top">
-          <h2 class="app-name">Gas Tracker</h2>
-          <span class="app-tag">Automotive</span>
-        </div>
-        <p class="app-desc">
-          Fuel mileage, EV charging economy, and vehicle maintenance tracker with clean local statistics, cost-per-mile analysis, and CSV export.
-        </p>
-        <div class="app-links">
-          <a href="privacy/gastracker.html" class="app-link">Privacy Policy &rarr;</a>
-        </div>
-      </div>
-
-    </main>
-
-    <!-- Compliance Hub Callout -->
-    <section style="margin-top: 3rem;">
-      <div class="info-card">
-        <h3 style="font-size: 1.15rem; font-weight: 700; margin-bottom: 0.5rem;">Google Play Store Compliance &amp; Declarations</h3>
-        <p style="color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 1.25rem;">
-          Looking for official privacy policies, data deletion protocols, or Foreground Service video demonstrations submitted to Google Play Console?
-        </p>
-        <div style="display: flex; gap: 0.85rem; flex-wrap: wrap;">
-          <a href="privacy/index.html" class="btn-link">View All Privacy Policies &rarr;</a>
-          <a href="declarations/index.html" class="btn-link" style="background: transparent; color: var(--text-secondary); border-color: var(--border);">Foreground Service Declarations &rarr;</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Interior Footer -->
-    <footer class="site-footer">
-      <div>&copy; 2026 Ryan Gustafson (naryzach). All rights reserved.</div>
-      <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
-        <a href="index.html">Home</a> &bull;
-        <a href="about.html">About</a> &bull;
-        <a href="projects.html">Projects</a> &bull;
-        <a href="photography.html">Photography</a> &bull;
-        <a href="privacy/index.html">Privacy</a>
-      </div>
-    </footer>
-
+  <div class="apps">
+    <article class="app"><h3>Pocket Studio</h3><p class="tag">Audio</p>
+      <p>A private multitrack audio recorder and songwriter&rsquo;s workbench. Record takes, detect chords and musical scales, tune instruments, and optionally sync backups to your own WebDAV server.</p>
+      <p class="links"><a href="privacy/pocketstudio.html">Privacy policy</a> <a href="declarations/pocketstudio-foreground-services.html">Declarations</a></p></article>
+    <article class="app"><h3>SkiLog</h3><p class="tag">Outdoors</p>
+      <p>Day log and conditions journal for ski tours and resort days. Tracks days on snow, gear, vertical drop, GPS routes and snowpack observations.</p>
+      <p class="links"><a href="privacy/skilog.html">Privacy policy</a> <a href="declarations/skilog-foreground-service.html">FGS declaration</a></p></article>
+    <article class="app"><h3>IronLog</h3><p class="tag">Fitness</p>
+      <p>Strength training and workout tracker built for fast logging between sets, with automated rest timers, progressive-overload notes and no clutter.</p>
+      <p class="links"><a href="privacy/ironlog.html">Privacy policy</a> <a href="declarations/ironlog-foreground-service.html">FGS declaration</a></p></article>
+    <article class="app"><h3>WeighIn</h3><p class="tag">Health</p>
+      <p>Bluetooth smart-scale reader and weight-trend companion. Syncs directly with Android Health Connect, with no third-party cloud dependencies.</p>
+      <p class="links"><a href="privacy/weighin.html">Privacy policy</a></p></article>
+    <article class="app"><h3>Journal</h3><p class="tag">Lifestyle</p>
+      <p>Private daily reflection notebook, habit-streak tracker and local voice memos, with encrypted storage, mood trends and no network transmission.</p>
+      <p class="links"><a href="privacy/journal.html">Privacy policy</a></p></article>
+    <article class="app"><h3>Recipe Collection</h3><p class="tag">Culinary</p>
+      <p>Zero-permission, offline digital cookbook for recipes, ingredients, step-by-step cooking timers and meal planning.</p>
+      <p class="links"><a href="privacy/recipecollection.html">Privacy policy</a></p></article>
+    <article class="app"><h3>Lab Manager</h3><p class="tag">Research</p>
+      <p>Consumable inventory and reagent tracking for scientific laboratories, with camera-based barcode scanning and stock-level alerts.</p>
+      <p class="links"><a href="privacy/labmanager.html">Privacy policy</a></p></article>
+    <article class="app"><h3>Gas Tracker</h3><p class="tag">Automotive</p>
+      <p>Fuel mileage, EV charging economy and vehicle maintenance tracker with local statistics, cost-per-mile analysis and CSV export.</p>
+      <p class="links"><a href="privacy/gastracker.html">Privacy policy</a></p></article>
   </div>
 
+  <h2>Google Play compliance</h2>
+  <p>Privacy policies, data-deletion information and the foreground-service video demonstrations submitted to the Google Play Console are collected here.</p>
+  <p><a href="privacy/index.html">All privacy policies</a> &middot; <a href="declarations/index.html">Foreground service declarations</a></p>
+
+</div></main>
+
+<footer class="site-footer"><div class="wrap">
+  <p>&copy; 2026 Ryan J. Gustafson</p>
+  <p><a href="privacy/index.html">App privacy policies</a> &middot; <a href="declarations/index.html">Play Store declarations</a> &middot; <a href="https://github.com/naryzach">GitHub</a> &middot; <a href="https://orcid.org/0009-0003-2152-9624">ORCID</a></p>
+</div></footer>
 </body>
 </html>

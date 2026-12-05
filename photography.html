@@ -1,109 +1,55 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Photography | Ryan Gustafson</title>
-  <meta name="description" content="Photography and creative visual work by Ryan Gustafson. High-altitude storms, landscapes, ballooning events, and the creative inspiration behind LightCraft.">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="icon" type="image/png" href="images/ryan-avatar.png">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Photography | Ryan J. Gustafson</title>
+<meta name="description" content="Storm, night-sky and balloon photography by Ryan J. Gustafson in the Sierra Nevada and Reno, Nevada.">
+<link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-  
-  <div class="page-container">
-    
-    <!-- Top Nav -->
-    <nav class="top-nav">
-      <a href="index.html" class="top-brand">
-        <img src="images/ryan-avatar.png" alt="Ryan Gustafson">
-        <span>Ryan Gustafson</span>
-      </a>
-      <ul class="top-nav-links">
-        <li><a href="about.html">About &amp; CV</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="apps.html">Apps</a></li>
-        <li><a href="photography.html" class="active">Photography</a></li>
-        <li><a href="privacy/index.html">Privacy</a></li>
-        <li><a href="mailto:ryangustafson@med.unr.edu">Contact</a></li>
-      </ul>
-    </nav>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+  <a class="brand" href="index.html">Ryan J. Gustafson</a>
+  <nav class="site-nav" aria-label="Main">
+    <a href="research.html">Research</a>
+    <a href="publications.html">Publications</a>
+    <a href="about.html">CV</a>
+    <a href="projects.html">Projects</a>
+    <a href="apps.html">Apps</a>
+    <a href="photography.html" aria-current="page">Photography</a>
+  </nav>
+</div></header>
 
-    <!-- Page Header -->
-    <header class="page-header">
-      <a href="index.html" class="page-breadcrumb">&larr; Back to Home</a>
-      <h1 class="page-title">Photography &amp; Visual Work</h1>
-      <p class="page-subtitle">
-        Capturing atmospheric phenomena, high-altitude night skies, and landscape geometry. This creative pursuit directly inspired building LightCraft in pure Rust.
-      </p>
-    </header>
+<main id="main"><div class="wrap">
 
-    <main class="photo-gallery">
-      
-      <!-- Photo 1: High-Altitude Electrical Storm -->
-      <figure class="photo-piece">
-        <div class="photo-frame">
-          <img src="images/photo-night-storm.jpg" alt="High-altitude electrical storm towering over illuminated city lights">
-        </div>
-        <figcaption class="photo-meta">
-          <h2 class="photo-title">Electrical Storm Over City Nightscape</h2>
-          <p class="photo-description">
-            A high-altitude capture of a violent thunderstorm towering above distant glowing urban grids. Processing the dynamic range between lightning highlights and dark night terrain required meticulous RAW curve manipulation.
-          </p>
-        </figcaption>
-      </figure>
+  <h1 class="page-title">Photography</h1>
+  <p class="page-intro">Atmospheric phenomena, high-altitude night skies and landscape geometry. This pursuit led me to build <a href="projects.html">LightCraft</a>.</p>
 
-      <!-- Photo 2: The Great Reno Balloon Race - Mass Ascension -->
-      <figure class="photo-piece">
-        <div class="photo-frame">
-          <img src="images/photo-balloons.jpg" alt="Vibrant hot air balloons illuminating against twilight sky at The Great Reno Balloon Race">
-        </div>
-        <figcaption class="photo-meta">
-          <h2 class="photo-title">Glow &amp; Ascent &bull; The Great Reno Balloon Race</h2>
-          <p class="photo-description">
-            Captured as an official photographer for <strong>The Great Reno Balloon Race</strong> at Rancho San Rafael Regional Park in Reno, Nevada. Hot air balloons illuminated by burner flames glowing like lanterns in the twilight sky. The interplay of vibrant color gamuts and high-contrast ambient light demands precise color fidelity and raw curve calibration.
-          </p>
-        </figcaption>
-      </figure>
-
-      <!-- Photo 3: The Great Reno Balloon Race - Twilight Glow -->
-      <figure class="photo-piece">
-        <div class="photo-frame">
-          <img src="images/photo-balloons-cluster.jpg" alt="Cluster of glowing hot air balloons ascending against twilight sky in Reno, NV">
-        </div>
-        <figcaption class="photo-meta">
-          <h2 class="photo-title">Twilight Glow &bull; Rancho San Rafael Park</h2>
-          <p class="photo-description">
-            A vertical ascent sequence captured during the early morning pre-dawn glow show. Balancing deep shadows and high-intensity burner flare in high-contrast environments highlights the necessity of fine-tuned RAW dynamic range control.
-          </p>
-        </figcaption>
-      </figure>
-
-      <!-- Context Connection Callout -->
-      <div class="info-card" style="margin-top: 1rem;">
-        <h3 style="font-size: 1.15rem; font-weight: 700; margin-bottom: 0.5rem; color: var(--text-primary);">
-          Connecting Photography to Code: The Birth of LightCraft
-        </h3>
-        <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.65; margin-bottom: 1rem;">
-          Frustrated by the memory overhead, subscription bloat, and proprietary locks of existing photo cataloging software, I set out to build <strong>LightCraft</strong>—an open-source, clean-room reimplementation of Lightroom written in pure Rust. Photographers deserve fast, local, non-destructive tools that respect their machine and their pixels.
-        </p>
-        <a href="projects.html" class="btn-link">Explore the LightCraft Project &rarr;</a>
-      </div>
-
-    </main>
-
-    <!-- Interior Footer -->
-    <footer class="site-footer">
-      <div>&copy; 2026 Ryan Gustafson (naryzach). All rights reserved.</div>
-      <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
-        <a href="index.html">Home</a> &bull;
-        <a href="about.html">About</a> &bull;
-        <a href="projects.html">Projects</a> &bull;
-        <a href="apps.html">Apps</a> &bull;
-        <a href="privacy/index.html">Privacy</a>
-      </div>
-    </footer>
-
+  <div class="gallery">
+    <figure>
+      <img src="images/photo-night-storm.jpg" alt="High-altitude electrical storm towering over illuminated city lights" loading="lazy">
+      <figcaption><strong>Electrical storm over a city nightscape</strong>A high-altitude capture of a violent thunderstorm towering above distant glowing urban grids. Processing the range between lightning highlights and dark night terrain required careful RAW curve work.</figcaption>
+    </figure>
+    <figure>
+      <img src="images/photo-balloons.jpg" alt="Hot air balloons glowing against the twilight sky at The Great Reno Balloon Race" loading="lazy">
+      <figcaption><strong>Glow and ascent, The Great Reno Balloon Race</strong>Taken as an official photographer for The Great Reno Balloon Race at Rancho San Rafael Regional Park in Reno, Nevada: balloons lit by burner flames like lanterns in the twilight sky.</figcaption>
+    </figure>
+    <figure>
+      <img src="images/photo-balloons-cluster.jpg" alt="A cluster of glowing hot air balloons ascending against the twilight sky in Reno, Nevada" loading="lazy">
+      <figcaption><strong>Twilight glow, Rancho San Rafael Park</strong>A vertical ascent sequence from the early-morning glow show. High-contrast burner flare against deep shadow calls for careful control of RAW dynamic range.</figcaption>
+    </figure>
   </div>
 
+  <h2>From photography to code</h2>
+  <p>Frustrated by the memory overhead, subscription bloat and proprietary locks of existing photo-cataloging software, I set out to build LightCraft, an open-source, clean-room reimplementation of Lightroom written in pure Rust. Photographers deserve fast, local, non-destructive tools that respect their machine and their pixels.</p>
+  <p><a href="projects.html">Explore the LightCraft project</a></p>
+
+</div></main>
+
+<footer class="site-footer"><div class="wrap">
+  <p>&copy; 2026 Ryan J. Gustafson</p>
+  <p><a href="privacy/index.html">App privacy policies</a> &middot; <a href="declarations/index.html">Play Store declarations</a> &middot; <a href="https://github.com/naryzach">GitHub</a> &middot; <a href="https://orcid.org/0009-0003-2152-9624">ORCID</a></p>
+</div></footer>
 </body>
 </html>
