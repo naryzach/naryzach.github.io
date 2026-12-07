@@ -30,12 +30,12 @@
         <div class="doc-meta">
           <strong>Application ID:</strong> <code>com.naryzach.weighin</code> &bull;
           <strong>Developer:</strong> Ryan (naryzach) &bull;
-          <strong>Effective Date:</strong> October 16, 2026
+          <strong>Effective Date:</strong> December 7, 2026
         </div>
 
         <div class="doc-callout">
           <p>
-            <strong>Summary:</strong> WeighIn connects directly to your Bluetooth smart scale and records body measurements locally or syncs them to Android Health Connect. Your sensitive health data never touches remote servers, advertisers, or third-party brokers.
+            <strong>Summary:</strong> WeighIn reads your Bluetooth scale, keeps your measurements on your phone and can write them to Android Health Connect. The App has no internet permission and the developer receives nothing. Your phone's own Android backup may copy its data.
           </p>
         </div>
 
@@ -49,9 +49,10 @@
           The App requests Bluetooth permissions (<code>BLUETOOTH_SCAN</code>, <code>BLUETOOTH_CONNECT</code>):
         </p>
         <ul>
-          <li><strong>Purpose:</strong> Used exclusively to discover and communicate directly with your nearby compatible bathroom smart scale (e.g. Renpho, Xiaomi, or standard BLE scales).</li>
-          <li><strong>Never for Location:</strong> Bluetooth scanning is declared with the flag <code>neverForLocation</code> in Android. The App does not track, determine, or infer your geographic location via Bluetooth beacons.</li>
-          <li><strong>Direct Pairing:</strong> Communication occurs peer-to-peer between your phone and your scale. Readings are not broadcast externally.</li>
+          <li><strong>Purpose:</strong> to find and talk to your scale (Vitafit and Renpho scales, and scales using the standard Bluetooth weight service).</li>
+          <li><strong>Not for location:</strong> scanning is declared <code>neverForLocation</code>.</li>
+          <li><strong>Android 11 and earlier:</strong> those versions require the location permission (<code>ACCESS_FINE_LOCATION</code>) for any Bluetooth scan, so the App asks for it there. It does not read or store your location.</li>
+          <li><strong>Direct connection:</strong> readings pass from the scale to your phone.</li>
         </ul>
 
         <h2>3. Health Connect &amp; Sensitive Health Data Policy</h2>
@@ -64,31 +65,36 @@
             <ul>
               <li>Health data is used exclusively to provide in-app weight and trend tracking for the user.</li>
               <li>Health data is <strong>never sold</strong>, shared with data brokers, or used for advertising, marketing, or credit-worthiness assessments.</li>
-              <li>Health data is never transferred to any third party or remote server.</li>
+              <li>The App itself sends health data to no remote server. Other apps you allow to read Health Connect can read what WeighIn writes there, and may sync it under their own policies.</li>
             </ul>
           </li>
         </ul>
 
-        <h2>4. Third-Party Services and Advertising</h2>
+        <h2>4. Android Backup</h2>
+        <p>
+          <strong>Android's own backup:</strong> if backup is turned on in your phone's settings, Android may copy this App's data into your Google account backup, and onto a new phone when you transfer to it. Your phone controls this, not the App, and you can turn it off in Android's backup settings. This includes your weight and body-composition history.
+        </p>
+
+        <h2>5. Third-Party Services and Advertising</h2>
         <ul>
           <li><strong>Zero Ads:</strong> No third-party ad networks are present.</li>
           <li><strong>Zero Telemetry:</strong> No analytics SDKs monitor your weight or app usage.</li>
           <li><strong>No Cloud Accounts:</strong> The App does not require you to sign up for any account.</li>
         </ul>
 
-        <h2>5. Data Retention and Deletion</h2>
+        <h2>6. Data Retention and Deletion</h2>
         <ul>
           <li>You can delete individual weigh-ins or your complete measurement history directly in the App.</li>
           <li>To remove all local app data, clear storage in <em>Android Settings &gt; Apps &gt; WeighIn &gt; Storage &gt; Clear Storage</em> or uninstall the App.</li>
           <li>Data synchronized to Android Health Connect can be reviewed and deleted at any time through the system Health Connect settings on your phone.</li>
         </ul>
 
-        <h2>6. Children's Privacy</h2>
+        <h2>7. Children's Privacy</h2>
         <p>
           WeighIn is not directed at children under the age of 13 and does not knowingly collect data from children.
         </p>
 
-        <h2>7. Contact Us</h2>
+        <h2>8. Contact Us</h2>
         <p>
           If you have questions regarding WeighIn or health data protection, contact:
         </p>

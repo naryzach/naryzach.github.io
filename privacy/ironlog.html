@@ -30,12 +30,12 @@
         <div class="doc-meta">
           <strong>Application ID:</strong> <code>com.naryzach.ironlog</code> &bull;
           <strong>Developer:</strong> Ryan (naryzach) &bull;
-          <strong>Effective Date:</strong> October 16, 2026
+          <strong>Effective Date:</strong> December 7, 2026
         </div>
 
         <div class="doc-callout">
           <p>
-            <strong>Summary:</strong> IronLog is an offline-first strength training workout tracker. Your workout logs, sets, reps, and personal records remain strictly on your phone. No accounts required, no ads, and no user tracking.
+            <strong>Summary:</strong> IronLog is a strength training log. Your workouts stay on your phone unless you set up a backup or your phone's own Android backup copies them. No accounts, ads or tracking. The optional Wear OS watch app can read your heart rate to show it live.
           </p>
         </div>
 
@@ -46,7 +46,7 @@
 
         <h2>2. Data Collection and Local Storage</h2>
         <p>
-          All information created within the App is stored exclusively on your device in private application sandboxed storage:
+          Information you create in the App is stored in its private storage on your device (section 3 describes backups):
         </p>
         <ul>
           <li><strong>Workout Logs:</strong> Exercises performed, weights lifted, repetitions, rest durations, and personal training notes.</li>
@@ -57,11 +57,15 @@
           We operate no user accounts or remote database servers to collect or analyze your physical activity.
         </p>
 
-        <h2>3. Permissions and Services</h2>
+        <h2>3. Permissions, Network and Services</h2>
         <ul>
-          <li><strong>Notifications &amp; Vibration (<code>POST_NOTIFICATIONS</code>, <code>VIBRATE</code>):</strong> Used to notify you when rest timers finish between sets.</li>
-          <li><strong>Foreground Service (<code>FOREGROUND_SERVICE</code>):</strong> Used to keep your active workout timer running reliably when your screen is turned off or while switching between apps in the gym.</li>
-          <li><strong>Network Access (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Used solely if you opt to synchronize workout backups to your own private server (such as personal WebDAV/NAS storage). No connections are made without your explicit configuration.</li>
+          <li><strong>Notifications &amp; Vibration</strong> (<code>POST_NOTIFICATIONS</code>, <code>VIBRATE</code>): to tell you when a rest timer finishes.</li>
+          <li><strong>Foreground Service</strong> (<code>FOREGROUND_SERVICE</code>): to keep your workout timer running with the screen off.</li>
+          <li><strong>Heart rate, watch app only</strong> (<code>BODY_SENSORS</code>, <code>health.READ_HEART_RATE</code>): if you allow it, the watch reads your heart rate while the watch app is on screen, shows it, and during a workout sends it to your phone to be shown live. It is not saved in your workout history, not included in backups and not sent anywhere else.</li>
+          <li><strong>Phone and watch:</strong> workout details are exchanged between them through the Wear OS data layer, part of Google Play services.</li>
+          <li><strong>Network Access</strong> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>): for backups to your own WebDAV / NAS server, and to load a demonstration picture or video if you give an exercise a web address. If you type an <code>http://</code> address instead of <code>https://</code>, your password and files travel unencrypted.</li>
+          <li><strong>Backups you set up:</strong> to a folder you choose (which may be a cloud drive) or to your own server.</li>
+          <li><strong>Android's own backup:</strong> if backup is turned on in your phone's settings, Android may copy this App's data into your Google account backup, and onto a new phone when you transfer to it. Your phone controls this, not the App, and you can turn it off in Android's backup settings. Saved server passwords are left out.</li>
         </ul>
 
         <h2>4. Third-Party Services and Advertising</h2>

@@ -28,14 +28,14 @@
       <div class="doc-box">
         <h1>Privacy Policy for Lab Manager</h1>
         <div class="doc-meta">
-          <strong>Application ID:</strong> <code>com.ryang.labmanager</code> &bull;
+          <strong>Application ID:</strong> <code>com.naryzach.labmanager</code> &bull;
           <strong>Developer:</strong> Ryan (naryzach) &bull;
-          <strong>Effective Date:</strong> October 16, 2026
+          <strong>Effective Date:</strong> December 7, 2026
         </div>
 
         <div class="doc-callout">
           <p>
-            <strong>Summary:</strong> Lab Manager is a research laboratory reagent and inventory tracking tool. Camera access is used exclusively for on-device barcode and QR scanning. Inventory data connects only to your laboratory's designated backend. No advertising or third-party tracking.
+            <strong>Summary:</strong> Lab Manager is a client for your laboratory's inventory server, and you sign in with an account on that server. Scanning happens on your phone. Looking up an item your lab does not have searches the web. No advertising.
           </p>
         </div>
 
@@ -44,44 +44,55 @@
           Lab Manager ("the App") is an Android application developed by Ryan (naryzach) to assist research scientists and laboratory personnel in tracking consumable inventory, chemical reagents, order histories, and vendor manifests.
         </p>
 
-        <h2>2. Camera Access (Barcode Scanning)</h2>
+        <h2>2. Camera Access (Scanning)</h2>
         <p>
           The App requests access to your device camera (<code>android.permission.CAMERA</code>):
         </p>
         <ul>
-          <li><strong>Purpose:</strong> The camera is used solely to scan barcodes, Data Matrix codes, and QR codes printed on reagent bottles, consumable packaging, and laboratory manifests.</li>
-          <li><strong>On-Device Processing:</strong> Video frames from the camera viewfinder are processed completely on-device in real-time by the barcode detection engine to extract item identifiers. Camera frames are never recorded, saved to storage, or transmitted over the network.</li>
-          <li><strong>User Control:</strong> The camera is only active while the scanner interface is actively open.</li>
+          <li><strong>Purpose:</strong> to scan barcodes and QR codes and to read printed text on labels.</li>
+          <li><strong>On-device processing:</strong> camera frames are processed on your phone by Google's ML Kit and are not saved or uploaded. See section 6 for the diagnostic data ML Kit sends.</li>
+          <li><strong>User control:</strong> the camera is active only while the scanner is open.</li>
         </ul>
 
-        <h2>3. Network Access &amp; Laboratory Database Synchronization</h2>
+        <h2>3. Your Account</h2>
         <ul>
-          <li>The App uses network permissions (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>) strictly to synchronize inventory catalogs, stock levels, and order requests with your laboratory's configured database or server.</li>
-          <li>We do not redirect or copy laboratory inventory records to third-party data brokers or marketing services.</li>
+          <li>To sign up or sign in, your name, email address and password are sent to your laboratory's server (a Supabase project configured for the lab).</li>
+          <li>Your phone keeps a sign-in token and your email address so you stay signed in.</li>
+          <li>Your name is recorded on the server with the usage and order records you create, where others in your lab with access to those records can see it.</li>
         </ul>
 
-        <h2>4. Notifications</h2>
+        <h2>4. Network Access</h2>
         <ul>
-          <li>The App uses <code>POST_NOTIFICATIONS</code> to deliver alerts regarding low reagent stock levels, expiring chemicals, or incoming delivery updates.</li>
+          <li><strong>Your lab's server:</strong> inventory, usage, order requests and your account are read from and written to it.</li>
+          <li><strong>Web lookup:</strong> when you tap <em>Search the web</em>, and automatically after you scan something your lab does not have, the search words and any barcode are sent to DuckDuckGo (<code>lite.duckduckgo.com</code>) and UPCitemdb (<code>api.upcitemdb.com</code>). Those services also see your IP address.</li>
+          <li><strong>Links</strong> to products and shipment tracking open in your browser on those companies' websites.</li>
+          <li>The App is excluded from Android's cloud backup.</li>
         </ul>
 
-        <h2>5. Third-Party Services and Advertising</h2>
+        <h2>5. Notifications</h2>
+        <p>
+          The App uses <code>POST_NOTIFICATIONS</code> to tell you about new purchase requests and outstanding orders. It checks your lab's server for them periodically in the background.
+        </p>
+
+        <h2>6. Third-Party Services and Advertising</h2>
         <ul>
-          <li><strong>No Advertisements:</strong> Lab Manager contains zero commercial ad SDKs.</li>
-          <li><strong>No User Profiling:</strong> We do not track users across websites or apps.</li>
+          <li><strong>No advertisements</strong> and no tracking across other apps or websites. The developer sells no data.</li>
+          <li><strong>Google ML Kit</strong> (scanning) sends Google diagnostic and usage data: device and app details, a per-installation identifier, performance figures and error codes. Google's disclosure lists no camera images or scanned content among it.</li>
+          <li><strong>Web lookup services</strong> and your lab's server provider (Supabase) handle requests under their own privacy policies.</li>
         </ul>
 
-        <h2>6. Data Retention and Deletion</h2>
+        <h2>7. Data Retention and Deletion</h2>
         <ul>
-          <li>Local cached inventory data can be purged at any time by clearing storage via <em>Android Settings &gt; Apps &gt; Lab Manager &gt; Storage &gt; Clear Storage</em> or by uninstalling the App.</li>
+          <li>Data on your phone is removed by clearing the App's storage in <em>Android Settings &gt; Apps &gt; Lab Manager</em>, or by uninstalling it.</li>
+          <li>Your account and your lab's records are held on your laboratory's server. To have your account deleted, ask your laboratory administrator, or use the contact below.</li>
         </ul>
 
-        <h2>7. Children's Privacy</h2>
+        <h2>8. Children's Privacy</h2>
         <p>
           Lab Manager is professional laboratory software intended for adult researchers and is not directed at children.
         </p>
 
-        <h2>8. Contact Us</h2>
+        <h2>9. Contact Us</h2>
         <p>
           If you have questions regarding Lab Manager or data practices, please contact:
         </p>

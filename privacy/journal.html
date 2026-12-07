@@ -30,12 +30,12 @@
         <div class="doc-meta">
           <strong>Application ID:</strong> <code>com.naryzach.journal</code> &bull;
           <strong>Developer:</strong> Ryan (naryzach) &bull;
-          <strong>Effective Date:</strong> October 16, 2026
+          <strong>Effective Date:</strong> December 7, 2026
         </div>
 
         <div class="doc-callout">
           <p>
-            <strong>Summary:</strong> Journal is a private personal diary and habit tracker. Your intimate reflections, entries, photos, and voice notes are stored safely on your phone. No tracking, no ads, and no external access.
+            <strong>Summary:</strong> Journal keeps your entries, photos and voice notes on your phone. No ads or tracking, and the developer never receives them. It goes online only for backups you set up and, if you turn it on, for the weather. Adding a location to an entry also asks your phone's place-name service what the spot is called.
           </p>
         </div>
 
@@ -46,19 +46,22 @@
 
         <h2>2. Data Collection and Local Storage</h2>
         <p>
-          All journal entries, tags, mood indicators, checklists, and attached images are saved exclusively in the App's private local storage sandbox on your Android device:
+          Journal entries, tags, moods, checklists, photos and recordings are saved in the App's private storage on your device. Copies leave it only through backups and exports that you make:
         </p>
         <ul>
           <li>We operate no central server collecting or indexing your entries.</li>
-          <li>Your entries are not readable by other applications on your device.</li>
+          <li>Your entries are not readable by other applications on your device, and the App is excluded from Android's cloud backup.</li>
         </ul>
 
         <h2>3. Permissions and Use</h2>
         <ul>
-          <li><strong>Microphone (<code>RECORD_AUDIO</code>):</strong> Used only if you choose to record an audio note or attach a voice memo to a journal entry. Audio is recorded and stored locally on your device; it is never streamed to third-party speech recognition APIs.</li>
-          <li><strong>Approximate Location (<code>ACCESS_COARSE_LOCATION</code>):</strong> Used optionally to attach a broad city/region tag to a day's entry when you choose. Coordinates are stored with the entry locally and never shared.</li>
-          <li><strong>Notifications &amp; Boot (<code>POST_NOTIFICATIONS</code>, <code>RECEIVE_BOOT_COMPLETED</code>):</strong> Used strictly to schedule and deliver daily writing and habit reminders that you configure.</li>
-          <li><strong>Network Access (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Used solely for optional user-configured backups (such as personal WebDAV / NAS servers).</li>
+          <li><strong>Microphone</strong> (<code>RECORD_AUDIO</code>): only when you record a voice memo for an entry. It is stored on your device and is not sent to any speech recognition service.</li>
+          <li><strong>Location</strong> (<code>ACCESS_COARSE_LOCATION</code>): only when you add a location to an entry. The coordinates and a place name are stored with the entry. To get the name, the App asks Android's geocoder, which on most phones is run by Google and receives the coordinates.</li>
+          <li><strong>Weather (off by default):</strong> if you turn on <em>Add the weather with a location</em>, the coordinates, rounded to about 100 metres, are also sent to Open-Meteo (<code>api.open-meteo.com</code>).</li>
+          <li><strong>Notifications &amp; Boot</strong> (<code>POST_NOTIFICATIONS</code>, <code>RECEIVE_BOOT_COMPLETED</code>): to deliver the writing and habit reminders you set.</li>
+          <li><strong>Biometrics</strong> (<code>USE_BIOMETRIC</code>): for the optional app lock. The App never receives your fingerprint or face data.</li>
+          <li><strong>Network Access</strong> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>): for the weather lookup above and for backups to a server you own. If you type an <code>http://</code> address instead of <code>https://</code>, your password and files travel unencrypted.</li>
+          <li><strong>Backups you set up:</strong> to a folder you choose (which may be a cloud drive) or to your own WebDAV / NAS server. You can protect them with a passphrase; without one the backup file is not encrypted.</li>
         </ul>
 
         <h2>4. Third-Party Services and Analytics</h2>

@@ -30,12 +30,12 @@
         <div class="doc-meta">
           <strong>Application ID:</strong> <code>com.naryzach.gastracker</code> &bull;
           <strong>Developer:</strong> Ryan (naryzach) &bull;
-          <strong>Effective Date:</strong> October 16, 2026
+          <strong>Effective Date:</strong> December 7, 2026
         </div>
 
         <div class="doc-callout">
           <p>
-            <strong>Summary:</strong> Gas Tracker is a personal fuel and charging log built with privacy by design. Your vehicle data stays on your phone. The app has no accounts, no advertisements, no tracking, and collects no personal data.
+            <strong>Summary:</strong> Gas Tracker is a personal fuel and charging log. Your vehicle data stays on your phone unless you set up a backup or your phone's own Android backup copies it. The App has no accounts, advertising or tracking, and the developer receives no data.
           </p>
         </div>
 
@@ -54,16 +54,17 @@
           <li><strong>User Settings:</strong> Preferred distance and volume units, currency symbols, and UI theme.</li>
         </ul>
         <p>
-          All of this data is stored strictly in private, sandboxed application storage on your local Android device.
+          This data is stored in the App's private storage on your phone. Section 3 describes the ways a copy can leave it.
         </p>
 
         <h2>3. Network Access & User-Configured Backups</h2>
         <p>
-          By default, nothing ever leaves your phone. The App does not send telemetry, crash reports, or logs to the developer or any third party. The App requests network permissions (<code>android.permission.INTERNET</code> and <code>android.permission.ACCESS_NETWORK_STATE</code>) solely for optional user-configured backup targets:
+          The App sends no telemetry, crash reports or logs to the developer or any third party, and by itself connects to nothing. Copies of your data leave the phone only in these ways:
         </p>
         <ul>
-          <li><strong>Local/Cloud Folder Backup:</strong> If you select a folder via Android's system file picker (such as Google Drive, Dropbox, or Nextcloud), the App saves an encrypted or plain JSON backup directly to that folder.</li>
-          <li><strong>WebDAV / NAS Server Backup:</strong> If you configure a private WebDAV server address (such as a personal home NAS), the App uploads backup files directly over HTTPS. Non-secure plain HTTP connections can be refused, and authentication passwords are encrypted using the hardware-backed Android Keystore.</li>
+          <li><strong>Folder backup:</strong> if you pick a folder with Android's file picker (which may be Google Drive, Dropbox or similar), the App saves a JSON backup file there. The App does not encrypt that file.</li>
+          <li><strong>WebDAV / NAS backup:</strong> if you set up your own server, the App uploads backup files to it over HTTPS (plain <code>http://</code> addresses do not work). The server password is kept encrypted with the Android Keystore.</li>
+          <li><strong>Android's own backup:</strong> if backup is turned on in your phone's settings, Android may copy this App's data into your Google account backup, and onto a new phone when you transfer to it. Your phone controls this, not the App, and you can turn it off in Android's backup settings. The saved server password is left out.</li>
         </ul>
 
         <h2>4. Third-Party Services and Analytics</h2>
@@ -76,7 +77,7 @@
         <h2>5. Permissions Used</h2>
         <ul>
           <li><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>: Used only to reach user-specified backup servers.</li>
-          <li><code>RECEIVE_BOOT_COMPLETED</code> &amp; <code>WAKE_LOCK</code>: Used by Android WorkManager to reliably execute scheduled background backups you have enabled.</li>
+          <li><code>RECEIVE_BOOT_COMPLETED</code> &amp; <code>WAKE_LOCK</code>: Used (with the related foreground-service permission) by Android WorkManager to run the scheduled backups you have enabled.</li>
         </ul>
         <p>
           The App does not request access to your location, camera, microphone, contacts, or device media libraries.

@@ -30,12 +30,12 @@
         <div class="doc-meta">
           <strong>Application ID:</strong> <code>com.naryzach.pocketstudio</code> &bull;
           <strong>Developer:</strong> Ryan (naryzach) &bull;
-          <strong>Effective Date:</strong> October 16, 2026
+          <strong>Effective Date:</strong> December 7, 2026
         </div>
 
         <div class="doc-callout">
           <p>
-            <strong>Summary:</strong> Pocket Studio is designed with complete privacy in mind. Everything you create stays on your phone. The app has no accounts, no advertisements, no tracking, and no analytics. No data is ever collected by or transmitted to the developer.
+            <strong>Summary:</strong> Everything you create in Pocket Studio stays on your phone unless you back it up, share it, or send MIDI to another device. No accounts, advertising, tracking or analytics. Nothing is sent to the developer.
           </p>
         </div>
 
@@ -64,20 +64,20 @@
           <li>Used strictly to display playback or recording controls (such as Pause and Stop) in your device's notification area, ensuring you can control active takes while using other apps or with your screen turned off.</li>
         </ul>
 
-        <h3>Network Access and Optional Backups</h3>
+        <h3>Network Access, Backups and Wi-Fi MIDI</h3>
         <p>
           The App requests network permissions (<code>android.permission.INTERNET</code>, <code>android.permission.ACCESS_NETWORK_STATE</code>, and <code>FOREGROUND_SERVICE_DATA_SYNC</code>):
         </p>
         <ul>
-          <li><strong>User-Configured Backups:</strong> Network access is used <em>only</em> if you voluntarily configure backup synchronization to a server you own or control (such as a personal WebDAV server or Network Attached Storage / NAS box).</li>
-          <li><strong>No Developer Intermediary:</strong> When configured, backups transfer directly between your phone and your chosen destination server. The developer does not operate any intermediate proxy, cannot view your data, and receives no copy of your files.</li>
-          <li><strong>Default Offline Operation:</strong> If you do not configure an external backup location, the App never initiates any network connections.</li>
+          <li><strong>Backups you set up:</strong> to a folder you choose (which may be a cloud drive) or to your own WebDAV / NAS server. Files go directly there; the developer runs no server and receives no copy.</li>
+          <li><strong>Wi-Fi MIDI:</strong> if you use MIDI output over Wi-Fi, scanning sends a discovery message on your local network, and the notes you play are sent, unencrypted, to the computer you connect to. No audio or recordings are sent this way.</li>
+          <li>If you use neither, the App makes no network connections. It is excluded from Android's cloud backup.</li>
         </ul>
 
         <h2>3. Data Security and Credential Protection</h2>
         <ul>
           <li><strong>Encrypted Credentials:</strong> Any authentication credentials (server address, usernames, passwords) you enter for WebDAV backups are stored locally on your device with passwords securely encrypted using the Android Keystore system.</li>
-          <li><strong>Secure Transport:</strong> The App supports secure HTTPS transport for backups. If connecting to a local NAS with a self-signed certificate, you may approve that specific certificate by its fingerprint. Certificate verification is never disabled.</li>
+          <li><strong>Secure Transport:</strong> The App supports secure HTTPS transport for backups. If you type an <code>http://</code> address instead of <code>https://</code>, your password and files travel unencrypted. If connecting to a local NAS with a self-signed certificate, you may approve that specific certificate by its fingerprint. Certificate verification is never disabled.</li>
         </ul>
 
         <h2>4. Third-Party Services and Analytics</h2>

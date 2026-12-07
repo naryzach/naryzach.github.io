@@ -30,12 +30,12 @@
         <div class="doc-meta">
           <strong>Application ID:</strong> <code>com.naryzach.skilog</code> &bull;
           <strong>Developer:</strong> Ryan (naryzach) &bull;
-          <strong>Effective Date:</strong> October 16, 2026
+          <strong>Effective Date:</strong> December 7, 2026
         </div>
 
         <div class="doc-callout">
           <p>
-            <strong>Summary:</strong> SkiLog is a private ski day and tour tracker. Location and GPS track data are collected strictly on-device during user-initiated recording sessions and remain on your phone. No tracking, no ads, and no account required.
+            <strong>Summary:</strong> SkiLog records your ski days with GPS and keeps them on your phone. It has no account, advertising or analytics, and your tracks are never sent to the developer. It does go online to draw maps and to name ski areas that are not in its built-in list, and those requests reveal roughly which area you are viewing or skiing.
           </p>
         </div>
 
@@ -49,9 +49,11 @@
           SkiLog requests precise and approximate location permissions (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>, and foreground service <code>FOREGROUND_SERVICE_LOCATION</code>):
         </p>
         <ul>
-          <li><strong>Purpose:</strong> Location data is used solely to record your ski tracks on the mountain, compute speed, measure elevation change and vertical descent, and segment downhill runs versus lift rides.</li>
-          <li><strong>On-Device Processing:</strong> All GPS fixes and track geometries are calculated and stored locally on your device in the App's private database. Location coordinates are <strong>never</strong> transmitted to developer servers or external third parties.</li>
-          <li><strong>User Control:</strong> Location tracking only runs when you actively tap "Start Day" or "Record", and is accompanied by a persistent notification allowing you to pause or stop tracking at any time. Tracking stops immediately upon ending your session.</li>
+          <li><strong>Purpose:</strong> to record your ski tracks, compute speed, elevation and vertical, tell runs from lift rides, and work out which ski area you are at.</li>
+          <li><strong>Storage:</strong> tracks are processed and stored in the App's private storage on your phone. The App does not upload them. Section 4 lists what is sent over the network.</li>
+          <li><strong>When it is read:</strong> while you are recording a day, including with the screen off, with a persistent notification. While the App is open and you are not recording, it may also read the phone's last known position to show which ski area you are near and to centre the map. The App does not request background location.</li>
+          <li><strong>Your control:</strong> recording starts when you tap <em>Start tracking</em> and ends when you finish the day, or when automatic stop (which you can turn off) ends it.</li>
+          <li><strong>Other sensors:</strong> the barometer, for altitude, and during a fast lap the motion sensor and the number of GPS satellites in use.</li>
         </ul>
 
         <h2>3. Notifications and Background Operation</h2>
@@ -62,24 +64,23 @@
 
         <h2>4. Network Access and Backups</h2>
         <ul>
-          <li>The App requests <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> solely to allow you to synchronize your ski logs and GPX tracks to a user-owned backup server (such as your personal WebDAV/NAS server).</li>
-          <li>If you do not set up an external backup, the App operates entirely offline.</li>
+          <li><strong>Map pictures:</strong> the Trails, Topo and Satellite map styles download square map tiles from Esri (<code>server.arcgisonline.com</code>) and a ski-run overlay from OpenSnowMap (<code>tiles.opensnowmap.org</code>). Each request names a tile, so those services learn roughly which area you are viewing (which may be where you are) and your IP address. Maps open in the Trails style. The <em>Clean</em> style uses no tiles. Tiles are cached on your phone, and <em>Save offline</em> downloads a whole ski area. Your tracks are not sent.</li>
+          <li><strong>Naming a ski area:</strong> if you record somewhere that is not in the built-in list, the App asks the OpenStreetMap Overpass service (<code>overpass-api.de</code>) which ski area is there, sending your position rounded to about 100 metres. This is on by default; turn off <em>Look up unknown mountains online</em> in Settings.</li>
+          <li><strong>Backups you set up:</strong> to a folder you choose (which may be a cloud drive) or to your own WebDAV / NAS server. The server password is kept encrypted with the Android Keystore. If you type an <code>http://</code> address instead of <code>https://</code>, your password and files travel unencrypted.</li>
+          <li><strong>Files you export or share</strong> (GPX, CSV, backups) go wherever you send them.</li>
+          <li><strong>Android's own backup:</strong> if backup is turned on in your phone's settings, Android may copy this App's data into your Google account backup, and onto a new phone when you transfer to it. Your phone controls this, not the App, and you can turn it off in Android's backup settings. The saved server password and downloaded map tiles are left out.</li>
         </ul>
 
         <h2>5. Third-Party Services and Analytics</h2>
         <p>
-          SkiLog is built with zero surveillance architecture:
+          SkiLog contains no advertising or analytics libraries and sells no data. The only outside services it contacts on its own are the map and ski-area services in section 4; their own privacy policies apply to those requests.
         </p>
-        <ul>
-          <li>No advertising SDKs or third-party banners.</li>
-          <li>No behavioral analytics, telemetry, or user tracking services.</li>
-          <li>No location brokers or data resale.</li>
-        </ul>
 
         <h2>6. Data Retention and Deletion</h2>
         <ul>
-          <li>You can delete any ski day, individual run, or saved mountain record from the App's interface.</li>
-          <li>To permanently delete all tracked GPS data and session history, clear App data in <em>Android Settings &gt; Apps &gt; SkiLog &gt; Storage &gt; Clear Storage</em> or uninstall the App.</li>
+          <li>You can delete any ski day, fast lap or mountain you added from inside the App.</li>
+          <li><em>Settings &gt; Import &amp; export &gt; Erase all data</em> removes everything the App holds, and so does uninstalling it or clearing its storage in Android Settings.</li>
+          <li>Backups and exported files you made stay where you put them until you delete them.</li>
         </ul>
 
         <h2>7. Children's Privacy</h2>
