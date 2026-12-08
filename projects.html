@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Projects | Ryan J. Gustafson</title>
-<meta name="description" content="Software and hardware projects by Ryan J. Gustafson: molecular visualization and bioinformatics tools in Rust, an EPUB authoring suite, a transit-map circuit board design, and open-source contributions.">
+<meta name="description" content="Software and hardware projects by Ryan J. Gustafson: molecular visualization and bioinformatics tools in Rust, an EPUB authoring suite, teaching and clinic utilities, electronics projects, and open-source contributions.">
 <link rel="stylesheet" href="css/site.css?v=20261205b">
 </head>
 <body>
@@ -24,7 +24,7 @@
 <main id="main"><div class="wrap">
 
   <h1 class="page-title">Projects</h1>
-  <p class="page-intro">Software and hardware I build outside the laboratory, mostly in Rust and mostly begun this autumn. Each entry says how far along it is. My research is on the <a href="research.html">research page</a>, and my Android apps are <a href="apps.html">here</a>.</p>
+  <p class="page-intro">Software and hardware I build outside the laboratory. Most of the software is in Rust and was begun this autumn; the teaching tools and some of the electronics are older. Each entry says how far along it is. My research is on the <a href="research.html">research page</a>, and my Android apps are <a href="apps.html">here</a>.</p>
 
   <h2>Scientific software</h2>
 
@@ -46,6 +46,16 @@
       <p class="where">Structural bioinformatics workbench</p>
       <p>A web workbench and command-line tool in Rust, inspired by Neurosnap.ai, for working with protein structures and sequences: PDB and mmCIF parsing, sequence and SMILES calculators, an in-browser 3D viewer, and a job store. The interface and analysis code stay separate from the deep-learning model weights, which run as separate GPU services.</p>
       <ul class="chips"><li>Rust</li><li>WebGL</li><li>Protein design tooling</li></ul>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="when">2026<br><span class="status">Early stage</span></div>
+    <div>
+      <h3>KotMol</h3>
+      <p class="where">Molecular viewer for Android</p>
+      <p>A companion to OxideMol for phones, written in Kotlin with OpenGL ES. It fetches structures from the Protein Data Bank by their identifier, reads PDB files and colors them by element, chain, secondary structure or hydrophobicity under touch control.</p>
+      <ul class="chips"><li>Kotlin</li><li>OpenGL ES</li><li>Structural biology</li></ul>
     </div>
   </div>
 
@@ -73,12 +83,64 @@
   </div>
 
   <div class="entry">
+    <div class="when">2026<br><span class="status">Alpha</span></div>
+    <div>
+      <h3>Spatial Instrument Studio</h3>
+      <p class="where">Hand-tracked virtual piano in the browser</p>
+      <p>An experiment in playing a piano and other virtual instruments with bare hands: a webcam tracks all ten fingers, and the browser draws the instrument and synthesizes its sound. Tracking and depth sensing still need much work.</p>
+      <ul class="chips"><li>TypeScript</li><li>Three.js</li><li>Hand tracking</li></ul>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="when">2026<br><span class="status">Working</span></div>
+    <div>
+      <h3>HouseLedger</h3>
+      <p class="where">Household bills and reimbursements</p>
+      <p>A self-hosted web app with a login for each household member. It creates each period&rsquo;s charges on schedule, records payments and reimbursements, and can send reminders.</p>
+      <ul class="chips"><li>Python</li><li>FastAPI</li><li>SQLite</li></ul>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="when">2026<br><span class="status">Early stage</span></div>
+    <div>
+      <h3>Quire</h3>
+      <p class="where">Bookkeeping for a small business</p>
+      <p>Double-entry bookkeeping written in Rust, as a desktop program and as a browser version that keeps its data on the user&rsquo;s own machine, with exports toward US self-employment tax forms.</p>
+      <ul class="chips"><li>Rust</li><li>SQLite</li></ul>
+    </div>
+  </div>
+
+  <h2>Teaching and student organizations</h2>
+
+  <div class="entry">
+    <div class="when">2024 &ndash; 2026</div>
+    <div>
+      <h3>Assessment calendar generator</h3>
+      <p class="where">University of Nevada, Reno School of Medicine</p>
+      <p>A Python script that turns the school&rsquo;s master assessment spreadsheet into one calendar file per class year for Google Calendar or Outlook. It copes with the layout changing between academic years and can export only the events that are new, so that re-importing does not create duplicates.</p>
+      <ul class="chips"><li>Python</li><li>iCalendar</li></ul>
+    </div>
+  </div>
+
+  <div class="entry">
     <div class="when">2024</div>
     <div>
       <h3>Student Outreach Clinic match tracking</h3>
       <p class="where">University of Nevada, Reno School of Medicine</p>
       <p>Google Apps Script automation for the free student-run clinics: Forms and Sheets scripts that track patient and volunteer matches, built while I was the clinic&rsquo;s webmaster.</p>
       <ul class="chips"><li>Google Apps Script</li><li>Privacy compliance</li></ul>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="when">2021 &ndash; 2024</div>
+    <div>
+      <h3>Anatomy lab utilities</h3>
+      <p class="where">Quiz generator and repeating timer</p>
+      <p>A Python script that builds quizzes and practicals from anatomy term lists, and Anatomy Timer, a repeating countdown timer for Windows written first in Python and then in C#.</p>
+      <ul class="chips"><li>Python</li><li>C#</li></ul>
     </div>
   </div>
 
@@ -103,6 +165,36 @@
       <p>An early-stage effort toward an open-source macOS graphics driver stack for the NVIDIA GeForce GTX 1660 Ti (Turing), developed on a Proxmox host with GPU passthrough. The longer-term aim is a tool that profiles a PC and builds a matching boot disk.</p>
       <ul class="chips"><li>Rust</li><li>Kernel and driver research</li></ul>
       <p class="more"><a href="https://git.naryzach.com/ryangustafson/opendarwin-boot">Source on Forgejo</a></p>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="when">2026<br><span class="status">Design</span></div>
+    <div>
+      <h3>3D-printed fittings</h3>
+      <p class="where">Parametric parts for things around the house</p>
+      <p>A drainage insert for a refrigerator&rsquo;s water-dispenser tray and brackets that add 2.5-inch drives to a NAS case, modeled in OpenSCAD.</p>
+      <ul class="chips"><li>OpenSCAD</li><li>3D printing</li></ul>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="when">2021 &ndash; 2023</div>
+    <div>
+      <h3>Breadboard computers</h3>
+      <p class="where">After Ben Eater&rsquo;s 6502 and 8-bit series</p>
+      <p>Work from following <a href="https://eater.net">Ben Eater</a>&rsquo;s series on building computers from simple chips: 6502 assembly programs, a small assembler for the 8-bit machine and circuit-board layouts.</p>
+      <ul class="chips"><li>Assembly</li><li>KiCad</li><li>Arduino</li></ul>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="when">2019 &ndash; 2020</div>
+    <div>
+      <h3>LED matrix boards</h3>
+      <p class="where">Circuit boards and firmware</p>
+      <p>KiCad boards for a small LED matrix and for a graduation-cap light display, with Arduino firmware that scrolls text and draws patterns.</p>
+      <ul class="chips"><li>KiCad</li><li>Arduino</li></ul>
     </div>
   </div>
 
