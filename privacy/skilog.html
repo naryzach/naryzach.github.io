@@ -30,18 +30,18 @@
         <div class="doc-meta">
           <strong>Application ID:</strong> <code>com.naryzach.skilog</code> &bull;
           <strong>Developer:</strong> Ryan (naryzach) &bull;
-          <strong>Effective Date:</strong> December 7, 2026
+          <strong>Effective Date:</strong> December 19, 2026
         </div>
 
         <div class="doc-callout">
           <p>
-            <strong>Summary:</strong> SkiLog records your ski days with GPS and keeps them on your phone. It has no account, advertising or analytics, and your tracks are never sent to the developer. It does go online to draw maps and to name ski areas that are not in its built-in list, and those requests reveal roughly which area you are viewing or skiing.
+            <strong>Summary:</strong> SkiLog records your ski days with GPS and keeps them on your phone. It has no account, advertising or analytics, and your tracks are never sent to the developer. It does go online to draw maps and to name ski areas that are not in its built-in list, and those requests reveal roughly which area you are viewing or skiing. Pictures you take with its camera button are saved by your phone's camera app in your Photos library; SkiLog keeps only a link and a position for each and never uploads them.
           </p>
         </div>
 
         <h2>1. Overview</h2>
         <p>
-          SkiLog ("the App") is an Android application developed by Ryan (naryzach) to track ski sessions, downhill laps, vertical drop, speed, and snow conditions. This document outlines how location and personal data are processed in compliance with Google Play Developer Policies.
+          SkiLog ("the App") is an Android application developed by Ryan (naryzach) to track ski sessions, downhill laps, vertical drop, speed, and snow conditions, and to mark the photos you take on the map. This document outlines how location and personal data are processed in compliance with Google Play Developer Policies.
         </p>
 
         <h2>2. Location Data Usage</h2>
@@ -50,45 +50,56 @@
         </p>
         <ul>
           <li><strong>Purpose:</strong> to record your ski tracks, compute speed, elevation and vertical, tell runs from lift rides, and work out which ski area you are at.</li>
-          <li><strong>Storage:</strong> tracks are processed and stored in the App's private storage on your phone. The App does not upload them. Section 4 lists what is sent over the network.</li>
+          <li><strong>Storage:</strong> tracks are processed and stored in the App's private storage on your phone. The App does not upload them. Section 5 lists what is sent over the network.</li>
           <li><strong>When it is read:</strong> while you are recording a day, including with the screen off, with a persistent notification. While the App is open and you are not recording, it may also read the phone's last known position to show which ski area you are near and to center the map. The App does not request background location.</li>
           <li><strong>Your control:</strong> recording starts when you tap <em>Start tracking</em> and ends when you finish the day, or when automatic stop (which you can turn off) ends it.</li>
           <li><strong>Other sensors:</strong> the barometer, for altitude, and during a fast lap the motion sensor and the number of GPS satellites in use.</li>
         </ul>
 
-        <h2>3. Notifications and Background Operation</h2>
+        <h2>3. Photos</h2>
+        <p>
+          The camera button on the recording screen and on the full-screen map lets you take a picture and see it marked on the map where you took it.
+        </p>
+        <ul>
+          <li><strong>How it works:</strong> SkiLog opens your phone's own camera app. The camera app saves the picture in your Photos library, in an album called <em>SkiLog</em>, where the Photos app and any other gallery find it. SkiLog does not use the camera itself, so it does not ask for the camera permission, and it cannot see the other pictures in your library.</li>
+          <li><strong>What SkiLog keeps:</strong> only a link to the picture, when it was taken, where it was taken, and a caption if you type one. The position is worked out from the track you recorded at the moment of the shutter. If that is not possible, SkiLog falls back to the location tag stored in that one picture, or to the last position the App received. The picture itself is never copied into the App.</li>
+          <li><strong>Uploads:</strong> SkiLog never uploads your pictures. A backup made by the App holds the links, times, positions and captions, but not the pictures. Whether your Photos app backs the pictures up is controlled by your phone (Google Photos, for example), not by SkiLog.</li>
+          <li><strong>Your control:</strong> you can remove a photo's marker, or delete a whole day, from inside the App. That removes the markers only; the pictures stay in your Photos library until you delete them there.</li>
+        </ul>
+
+        <h2>4. Notifications and Background Operation</h2>
         <ul>
           <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Displays the active recording session status, run counts, current elevation, and quick stop/pause actions.</li>
           <li><strong>Wake Lock (<code>WAKE_LOCK</code>):</strong> Allows the GPS receiver to accurately record track points while your phone is safely stored in your ski jacket pocket with the screen off.</li>
         </ul>
 
-        <h2>4. Network Access and Backups</h2>
+        <h2>5. Network Access and Backups</h2>
         <ul>
           <li><strong>Map pictures:</strong> the Trails, Topo and Satellite map styles download square map tiles from Esri (<code>server.arcgisonline.com</code>) and a ski-run overlay from OpenSnowMap (<code>tiles.opensnowmap.org</code>). Each request names a tile, so those services learn roughly which area you are viewing (which may be where you are) and your IP address. Maps open in the Trails style. The <em>Clean</em> style uses no tiles. Tiles are cached on your phone, and <em>Save offline</em> downloads a whole ski area. Your tracks are not sent.</li>
           <li><strong>Naming a ski area:</strong> if you record somewhere that is not in the built-in list, the App asks the OpenStreetMap Overpass service (<code>overpass-api.de</code>) which ski area is there, sending your position rounded to about 100 meters. This is on by default; turn off <em>Look up unknown mountains online</em> in Settings.</li>
           <li><strong>Backups you set up:</strong> to a folder you choose (which may be a cloud drive) or to your own WebDAV / NAS server. The server password is kept encrypted with the Android Keystore. If you type an <code>http://</code> address instead of <code>https://</code>, your password and files travel unencrypted.</li>
           <li><strong>Files you export or share</strong> (GPX, CSV, backups) go wherever you send them.</li>
-          <li><strong>Android's own backup:</strong> if backup is turned on in your phone's settings, Android may copy this App's data into your Google account backup, and onto a new phone when you transfer to it. Your phone controls this, not the App, and you can turn it off in Android's backup settings. The saved server password and downloaded map tiles are left out.</li>
+          <li><strong>Android's own backup:</strong> if backup is turned on in your phone's settings, Android may copy this App's data (including your photo markers, but not the pictures, which live in your Photos library) into your Google account backup, and onto a new phone when you transfer to it. Your phone controls this, not the App, and you can turn it off in Android's backup settings. The saved server password and downloaded map tiles are left out.</li>
         </ul>
 
-        <h2>5. Third-Party Services and Analytics</h2>
+        <h2>6. Third-Party Services and Analytics</h2>
         <p>
-          SkiLog contains no advertising or analytics libraries and sells no data. The only outside services it contacts on its own are the map and ski-area services in section 4; their own privacy policies apply to those requests.
+          SkiLog contains no advertising or analytics libraries and sells no data. The only outside services it contacts on its own are the map and ski-area services in section 5; their own privacy policies apply to those requests.
         </p>
 
-        <h2>6. Data Retention and Deletion</h2>
+        <h2>7. Data Retention and Deletion</h2>
         <ul>
-          <li>You can delete any ski day, fast lap or mountain you added from inside the App.</li>
+          <li>You can delete any ski day, fast lap, photo marker or mountain you added from inside the App. Deleting a day or a marker leaves the picture itself in your Photos library until you delete it there.</li>
           <li><em>Settings &gt; Import &amp; export &gt; Erase all data</em> removes everything the App holds, and so does uninstalling it or clearing its storage in Android Settings.</li>
           <li>Backups and exported files you made stay where you put them until you delete them.</li>
         </ul>
 
-        <h2>7. Children's Privacy</h2>
+        <h2>8. Children's Privacy</h2>
         <p>
           SkiLog is not directed at children under the age of 13 and does not knowingly collect personal information from children.
         </p>
 
-        <h2>8. Contact Information</h2>
+        <h2>9. Contact Information</h2>
         <p>
           If you have questions about SkiLog's privacy practices, contact:
         </p>
